@@ -7,42 +7,47 @@
 // 「四季と暦」は、節気と旬をアプリが自動で足すので、ここには季節のニュースを1件だけ入れます。
 // =============================================================
 window.KURAGE_NEWS = {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "sections": {
     "today": [
       {
         "region": "日本",
-        "telop": "秋サケ ほぼ半減",
-        "title": "秋サケの漁獲量、10月末で去年のほぼ半分。北海道で困惑も",
-        "summary": "全国の漁獲量は7800トンあまりと伝えられています。",
+        "telop": "バスケ 3大会連続W杯",
+        "title": "バスケ男子日本代表、カタールに逆転勝ちし3大会連続のW杯出場を決める",
+        "summary": "最大17点差をひっくり返し、84対73で勝ちました。3大会連続の出場は日本男子で初めてです。",
+        "world": "W杯は2027年8月にカタールで開かれます。アジアで最上位になると、2028年ロサンゼルス五輪の出場権も得られます。",
         "sources": [
           {
             "name": "NHK",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261129de83221"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261130de83396"
+          },
+          {
+            "name": "Yahoo!ニュース（スポーツ報知）",
+            "url": "https://news.yahoo.co.jp/articles/4ec8ceac554d221f11fe7e6460089a200d39fc61"
+          }
+        ]
+      },
+      {
+        "region": "世界",
+        "telop": "核禁条約 会議が開幕",
+        "title": "核兵器禁止条約の初めての再検討会議、ニューヨークで開幕。長崎の被爆者も現地へ",
+        "summary": "日本の野党5党も参加を予定しています。",
+        "sources": [
+          {
+            "name": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261130de83499"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "オスプレイ事故から3年",
-        "title": "屋久島沖のオスプレイ墜落事故から3年。慰霊碑に祈り",
-        "summary": "アメリカ軍の関係者らが慰霊碑を訪れ、祈りをささげました。",
+        "telop": "秋篠宮さま61歳に",
+        "title": "秋篠宮さまが誕生日の会見で「定年制」に言及",
+        "summary": "宮内庁は「慎重な検討が必要」としています。",
         "sources": [
           {
             "name": "NHK",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261129de83277"
-          }
-        ]
-      },
-      {
-        "region": "日本",
-        "telop": "特急あずさ60年",
-        "title": "特急「あずさ」の運行開始から60年。長野県諏訪市で模型の展示",
-        "summary": "鉄道模型を楽しむ催しが開かれました。",
-        "sources": [
-          {
-            "name": "NHK",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261129de83363"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261130de83921"
           }
         ]
       }
@@ -50,37 +55,41 @@ window.KURAGE_NEWS = {
     "ishikawa": [
       {
         "region": "日本",
-        "telop": "南加賀の病院が連携へ",
-        "title": "加賀市と小松市の公立2病院、連携に向けて初めての会合",
-        "summary": "将来の南加賀の医療をどう守るか、話し合いが始まりました。",
+        "telop": "「煌」初競り300万円",
+        "title": "最高級の寒ブリ「煌」の初競り、1本300万円",
+        "summary": "重さ15.5キロ、長さ97センチのブリが第1号に。回転ずしの「もりもり寿し」を展開する会社が落札しました。",
         "sources": [
           {
             "name": "NHK",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261129de83167"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261130de83776"
+          },
+          {
+            "name": "北國新聞",
+            "url": "https://www.hokkoku.co.jp/articles/-/2305643"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "雪かきボランティア協定",
-        "title": "金沢で、学生などのグループと雪かきボランティアの協定",
-        "summary": "高齢の人が多い地域などの除雪を手伝います。学生は「地域の方々のサポートになれば」と話しました。",
+        "telop": "空き家率15.6％",
+        "title": "石川県の空き家は約8万6400戸、空き家率15.6％。家族で早めの話し合いを",
+        "summary": "金沢で、実家の今後を家族で話し合おうと呼びかけるキャンペーンが始まりました。",
         "sources": [
           {
             "name": "Yahoo!ニュース（石川テレビ）",
-            "url": "https://news.yahoo.co.jp/articles/f326b2ee23e6965a02e298a68d2485ad094bc8df"
+            "url": "https://news.yahoo.co.jp/articles/a2f1c439126df04917dc666c4399b888367b418d"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "春高バレー 初戦決まる",
-        "title": "春の高校バレー、石川代表の初戦が決定",
-        "summary": "小松大谷は川内商工と、金沢商業は札幌山の手と対戦します。",
+        "telop": "石川出身の4人がプロへ",
+        "title": "プロ野球選手として第一歩。石川出身の選手が意気込み",
+        "summary": "ロッテ1位指名の珠洲市出身・米沢友翔投手らが「活躍する姿を見てほしい」と話しました。",
         "sources": [
           {
-            "name": "Yahoo!ニュース（石川テレビ）",
-            "url": "https://news.yahoo.co.jp/articles/aa5775dc83424a4a95fb3d3cc8541dcc29b34116"
+            "name": "Yahoo!ニュース（テレビ金沢）",
+            "url": "https://news.yahoo.co.jp/articles/c64b61b2d470e95ca22e6f25f5be2354f57f2844"
           }
         ]
       }
@@ -88,37 +97,37 @@ window.KURAGE_NEWS = {
     "kosodate": [
       {
         "region": "日本",
-        "telop": "子どもの心のケア",
-        "title": "被災した子どもの心の健康を考えるシンポジウム。金沢大学が開催",
-        "summary": "地震を経験した子どもたちを、どう支えていくかが話し合われました。",
+        "telop": "保育の無償化 上限アップ",
+        "title": "幼児教育・保育の無償化、10月から給付の上限額が最大4万5700円に",
+        "summary": "認可外の施設などを使う家庭の負担が軽くなります。約60万人の保護者が対象と見こまれています。",
         "sources": [
           {
-            "name": "NHK",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261129de83296"
+            "name": "Yahoo!ニュース（BCN）",
+            "url": "https://news.yahoo.co.jp/articles/80ba714175e1cc22de1fac2b99f2bd6ece9fe1d2"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "0〜2歳の保育料",
-        "title": "0〜2歳の保育料は、国の制度では原則無償化されていない",
-        "summary": "3〜5歳は無料ですが、0〜2歳は住民税非課税世帯などをのぞき有料です。一部の自治体は独自に無料にしています。",
+        "telop": "子どもと一緒に出勤",
+        "title": "高知県庁で、子どもと一緒に働ける制度が始まる。高校生までは全国初",
+        "summary": "子どもや孫を職場に連れて仕事ができる「ファミリー勤務制度」です。",
         "sources": [
           {
-            "name": "Yahoo!ニュース（ファイナンシャルフィールド）",
-            "url": "https://news.yahoo.co.jp/articles/1bf990f26e5f4c66921aef8e0add527e7ac88c9c"
+            "name": "Yahoo!ニュース（テレビ高知）",
+            "url": "https://news.yahoo.co.jp/articles/564f79ed9432b15246274d14b4689d4b004f200f"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "クラファンで子育て支援",
-        "title": "京都府八幡市の市長、子育て支援を充実させるためクラウドファンディング",
-        "summary": "財源を広く集める考えを示しました。",
+        "telop": "1000万円給付に賛否",
+        "title": "「第3子以降に1000万円」案。5人の父のつるの剛士さんは「子育ては長いので減税を」",
+        "summary": "財源がはっきりしないという指摘も出ています。",
         "sources": [
           {
-            "name": "NHK",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261127de82402"
+            "name": "Yahoo!ニュース（関西テレビ）",
+            "url": "https://news.yahoo.co.jp/articles/7fc94f5cc8bdfd09c3a71d1b18463f68695ba12d"
           }
         ]
       }
@@ -126,37 +135,37 @@ window.KURAGE_NEWS = {
     "kids": [
       {
         "region": "日本",
-        "telop": "地元の文化を体験",
-        "title": "岩手県久慈市で、小学生が地元の文化や芸術を体験",
-        "summary": "3年生から6年生が、地域の伝統にふれました。",
+        "telop": "病院から動物園見学",
+        "title": "愛媛で、入院中の子どもたちがオンラインで動物園を見学",
+        "summary": "病院にいても、動物たちの様子を楽しめました。",
         "sources": [
           {
             "name": "NHK",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261129de83325"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261130de83783"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "ゲームでりんご学習",
-        "title": "青森県弘前市で、カードゲームでりんごを学ぶ体験授業",
-        "summary": "楽しみながら、地元の名産のりんごについて学びました。",
+        "telop": "マンドリルの赤ちゃん",
+        "title": "北九州市の到津の森公園で、マンドリルの赤ちゃんがかわいい姿",
+        "summary": "マンドリルは、赤と青のあざやかな顔が特徴のサルのなかまです。",
         "sources": [
           {
             "name": "NHK",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261126de81965"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261130de83599"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "水星を回る探査機",
-        "title": "日本とヨーロッパの探査機「ベピコロンボ」が水星を回りはじめた",
-        "summary": "水星を回る探査機は、史上2機目です。水星は太陽にいちばん近い惑星です。",
+        "telop": "五輪選手のスポーツ教室",
+        "title": "オリンピックやパラリンピックに出た選手が、スポーツの楽しさを伝える教室",
+        "summary": "子どもたちが、トップ選手から直接教わりました。",
         "sources": [
           {
-            "name": "ナゾロジー",
-            "url": "https://nazology.kusuguru.co.jp/archives/211655"
+            "name": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261130de83846"
           }
         ]
       }
@@ -164,40 +173,39 @@ window.KURAGE_NEWS = {
     "sports": [
       {
         "region": "日本",
-        "telop": "村瀬心椛 W杯で優勝",
-        "title": "スノーボード・ビッグエアのW杯開幕戦、五輪金メダルの村瀬心椛選手が優勝",
-        "summary": "オーストリアで行われました。",
-        "detail": "ビッグエアは、大きなジャンプ台から飛び出して、空中での回転や技の美しさを競う種目です。",
+        "telop": "卓球 W杯で連勝",
+        "title": "卓球の混合団体ワールドカップ、日本が開幕から連勝",
+        "summary": "ロシアに8対2、ルーマニアに8対3で勝ちました。張本美和選手がヨーロッパの女王にストレート勝ちしました。",
+        "detail": "混合団体は、男子と女子がチームになって戦う種目。試合ごとの得点を合計して勝ち負けを決めます。",
         "sources": [
           {
-            "name": "NHK",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261129de83227"
+            "name": "Yahoo!ニュース（Rallys）",
+            "url": "https://news.yahoo.co.jp/articles/68374bf72bc465410764eaf19b51e9d7efd97e97"
           }
         ]
       },
       {
         "region": "世界",
-        "telop": "ジャパンC 英国馬が勝利",
-        "title": "競馬のジャパンカップ、イギリスのオンブズマンが優勝。外国馬が1、2着",
-        "summary": "外国馬のワンツーは24年ぶりと報じられています。",
-        "detail": "ジャパンカップは、世界の強い馬を招いて東京競馬場で開く、日本を代表するレースの一つです。",
+        "telop": "F1 アントネッリが圧勝",
+        "title": "F1カタールGP、今季王者のアントネッリ選手が31秒差で圧勝",
+        "summary": "フェルスタッペン選手は4位。ホンダのエンジンを積むアストンマーティンは2台ともリタイアでした。",
+        "detail": "F1は、世界最速の車で争う自動車レース。1周数キロのコースを何十周も走ってゴールを競います。",
         "sources": [
           {
-            "name": "Yahoo!ニュース（スポニチ）",
-            "url": "https://news.yahoo.co.jp/articles/4e10a393710f576007ec18dd33b5565a38871cb4"
+            "name": "Yahoo!ニュース（TopNews）",
+            "url": "https://news.yahoo.co.jp/articles/de83c6853c9df61976854b94f3ea198336fd6bfb"
           }
         ]
       },
       {
-        "region": "日本",
-        "telop": "町田 5試合ぶり勝利",
-        "title": "サッカーJ1、町田が東京ヴェルディに4対1で勝ち、5試合ぶりの白星",
-        "summary": "4試合続けて引き分けていました。",
-        "detail": "白星は「勝ち」のこと。相撲の星取表で、勝ちを白い丸で書くことから来ています。",
+        "region": "世界",
+        "telop": "U-17W杯 16強決まる",
+        "title": "サッカーU-17W杯の決勝トーナメント開幕。ブラジルやアルゼンチンが勝ち進む",
+        "summary": "アジア勢は初日に全敗でした。スペインは早くも大会の得点記録に並ぶ26ゴールです。",
         "sources": [
           {
-            "name": "Yahoo!ニュース（スポニチ）",
-            "url": "https://news.yahoo.co.jp/articles/e1f8e19d5998ba58113ad8ea9ddab16211526982"
+            "name": "Yahoo!ニュース（ゲキサカ）",
+            "url": "https://news.yahoo.co.jp/articles/5c9b3d6dbc618abe66b9381240e8d2a7a0df5b5d"
           }
         ]
       }
@@ -205,75 +213,75 @@ window.KURAGE_NEWS = {
     "music": [
       {
         "region": "日本",
-        "telop": "LDH 国立競技場ライブ",
-        "title": "LDH初の国立競技場ライブ。20組が出演し、来年2月に放送・配信",
-        "summary": "28日と29日に開かれた「LDH LIVE-EXPO 2026」の編集版です。",
+        "telop": "CDTVでHANAフェス",
+        "title": "「CDTV」でHANAフェス開催。キンプリ、DOMOTO、セカオワらが出演",
+        "summary": "たくさんのアーティストが集まる特別企画です。",
         "sources": [
           {
             "name": "音楽ナタリー",
-            "url": "https://natalie.mu/music/news/700209"
+            "url": "https://natalie.mu/music/news/700412"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "友田オレ 新曲",
-        "title": "友田オレさん、新曲「スナイパー」と初めてのツーマンライブを発表",
-        "summary": "初めてのワンマンライブのステージで発表しました。",
+        "telop": "千葉LOOKが移転へ",
+        "title": "千葉の老舗ライブハウス「千葉LOOK」、ビルの老朽化で来年8月に退去",
+        "summary": "長く愛されてきたライブハウスです。",
         "sources": [
           {
             "name": "音楽ナタリー",
-            "url": "https://natalie.mu/music/news/700215"
+            "url": "https://natalie.mu/music/news/700250"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "ハマいく キタニタツヤが曲",
-        "title": "かまいたち濱家さんと生田絵梨花さんのユニット「ハマいく」を、キタニタツヤさんがプロデュース",
-        "summary": "音楽番組から生まれたユニットです。",
+        "telop": "BE:FIRSTの半年間",
+        "title": "BE:FIRSTが世界に挑む半年間に密着。NHK「Venue101」の特番",
+        "summary": "海外での挑戦の様子を伝えます。",
         "sources": [
           {
             "name": "音楽ナタリー",
-            "url": "https://natalie.mu/music/news/700170"
+            "url": "https://natalie.mu/music/news/700321"
           }
         ]
       }
     ],
     "science": [
       {
-        "region": "世界",
-        "telop": "土星の衛星の氷の粒",
-        "title": "土星の衛星エンケラドスがふき出す氷の粒、ひと粒ごとに中身がちがう",
-        "summary": "氷の下に海があるといわれる衛星で、粒にふくまれる塩の種類がばらばらでした。",
+        "region": "日本",
+        "telop": "130億年前の銀河",
+        "title": "金沢大学などのチーム、130億年前の「生まれたて」の銀河を観測。酸素は太陽の240分の1",
+        "summary": "ジェームズ・ウェッブ宇宙望遠鏡で調べました。宇宙の最初のころの星づくりを知る手がかりです。",
         "sources": [
           {
             "name": "ナゾロジー",
-            "url": "https://nazology.kusuguru.co.jp/archives/212587"
+            "url": "https://nazology.kusuguru.co.jp/archives/212686"
           }
         ]
       },
       {
         "region": "世界",
-        "telop": "脳から文章を読み取る",
-        "title": "手術なしで、脳の活動から「打った文章」をAIが読み取ることに成功",
-        "summary": "これまでは、頭の骨を開けて電極を入れる方法が中心でした。",
+        "telop": "家の中に2100種の生き物",
+        "title": "家の中の生き物を大調査。合計約2100種を見つける",
+        "summary": "約3000人が撮影した記録から、家の中にもたくさんの生き物がいることがわかりました。",
         "sources": [
           {
             "name": "ナゾロジー",
-            "url": "https://nazology.kusuguru.co.jp/archives/212445"
+            "url": "https://nazology.kusuguru.co.jp/archives/212656"
           }
         ]
       },
       {
         "region": "世界",
-        "telop": "古代エジプトの呪い",
-        "title": "3400年前のゴミ捨て場から、古代エジプトの「呪い」を発見",
-        "summary": "呪いにかかわる遺物が見つかったと報告されています。",
+        "telop": "光るヤマアラシ",
+        "title": "毛むくじゃらの小さなヤマアラシ、紫外線を当てると光る",
+        "summary": "自分で光るのではなく、紫外線を受けて光って見えるしくみです。",
         "sources": [
           {
             "name": "ナゾロジー",
-            "url": "https://nazology.kusuguru.co.jp/archives/212396"
+            "url": "https://nazology.kusuguru.co.jp/archives/212406"
           }
         ]
       }
@@ -281,79 +289,79 @@ window.KURAGE_NEWS = {
     "anatomy": [
       {
         "region": "世界",
-        "telop": "アレルギーのはじまり",
-        "title": "アレルギーのはじまりは、肌や粘膜の「エネルギー不足」かもしれない",
-        "summary": "免疫の暴走ではなく、肌や粘膜の細胞が弱ることから始まるという新しい考え方です。",
-        "detail": "肌や鼻・のどの粘膜は、体の外と内のさかい目。ばい菌や異物が入らないように守る「最前線」です。",
+        "telop": "寿命に効くのは運動",
+        "title": "食事と運動、寿命への効き目は「くらべものにならない」ほどちがった",
+        "summary": "寿命とずっと強く結びついていたのは、運動のほうでした。",
+        "detail": "筋肉は、体重の約4割をしめる大きな組織。動かすことで血の流れがよくなり、体全体が元気に保たれます。",
         "sources": [
           {
             "name": "ナゾロジー",
-            "url": "https://nazology.kusuguru.co.jp/archives/212604"
+            "url": "https://nazology.kusuguru.co.jp/archives/212542"
           }
         ]
       },
       {
         "region": "世界",
-        "telop": "神経細胞は何でも屋",
-        "title": "脳の神経細胞の多くは「専門家」ではなく「何でも屋」だった",
-        "summary": "マウスの研究で、いろいろな役割をこなす細胞が多いことがわかりました。",
-        "detail": "神経細胞どうしのつなぎ目を「シナプス」といいます。脳には100兆個以上のシナプスがあるといわれます。",
+        "telop": "子どものころの言葉の傷",
+        "title": "子どものころに言葉や態度で傷つけられた人ほど、大人になって心を病みやすい",
+        "summary": "体へのけがだけでなく、言葉も心に長く影響することがわかりました。",
+        "detail": "ストレスを感じると、副腎（ふくじん）という腎臓の上にある小さな臓器からコルチゾールというホルモンが出ます。",
         "sources": [
           {
             "name": "ナゾロジー",
-            "url": "https://nazology.kusuguru.co.jp/"
+            "url": "https://nazology.kusuguru.co.jp/archives/212427"
           }
         ]
       },
       {
         "region": "世界",
-        "telop": "職場のつながりと体",
-        "title": "職場のつながりは、少なすぎても多すぎても辞めやすい",
-        "summary": "ほどよい人間関係が、長く働くための大事な条件のようです。",
-        "detail": "人とのつながりを感じると、脳ではオキシトシンという物質が出て、安心感につながるといわれます。",
+        "telop": "地球の中心の炭素",
+        "title": "地球の中心にある炭素は、太陽系の遠くから届いていた",
+        "summary": "地球の核にある炭素の量を、ハワイの溶岩の結晶から初めて見積もりました。",
+        "detail": "人の体も炭素でできています。体重の約18％が炭素で、酸素についで多い元素です。",
         "sources": [
           {
             "name": "ナゾロジー",
-            "url": "https://nazology.kusuguru.co.jp/archives/212385"
+            "url": "https://nazology.kusuguru.co.jp/archives/212696"
           }
         ]
       }
     ],
     "phyto": [
       {
-        "region": "日本",
-        "telop": "小豆と生薬の入浴剤",
-        "title": "来年の干支「未」の限定入浴剤。小豆と天然生薬の薬湯",
-        "summary": "京都の薬舗の「天然漢方スパハーブ」の限定版で、税込1,320円です。",
-        "detail": "小豆は、赤い色が魔よけになるとされ、昔からお祝いごとに使われてきました。",
+        "region": "世界",
+        "telop": "台湾の漢方美容",
+        "title": "漢方や中医学が暮らしに根づく台湾の美容アイテム",
+        "summary": "ゼラニウムやヨモギなど、植物の香りのアロマオイルが紹介されています。",
+        "detail": "ヨモギは日本でも「もちぐさ」と呼ばれ、草もちやお灸のもぐさに使われてきた身近な薬草です。",
         "sources": [
           {
-            "name": "PR TIMES",
-            "url": "https://prtimes.jp/main/html/rd/p/000000023.000009582.html"
+            "name": "Yahoo!ニュース（Hanako Web）",
+            "url": "https://news.yahoo.co.jp/articles/269dc43d646fcea12fd0d7052c27d2f8b6007e78"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "漢方を体質で選ぶ",
-        "title": "オンライン診療で、体質チェックに合わせて漢方を選ぶ",
-        "summary": "漢方は、同じ症状でも体質によって合う薬がちがうと考えるのが特徴です。",
+        "telop": "漢方×モードの香り",
+        "title": "漢方の考えを、おしゃれな香りに作り変えるブランド「nonu」",
+        "summary": "漢方の思想を香りで表現する新しいブランドです。",
         "sources": [
           {
             "name": "PR TIMES",
-            "url": "https://prtimes.jp/main/html/rd/p/000000045.000100322.html"
+            "url": "https://prtimes.jp/main/html/rd/p/000000002.000182117.html"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "ツムラ×薬屋のひとりごと",
-        "title": "ツムラの漢方シリーズと映画「薬屋のひとりごと」のコラボ",
-        "summary": "11月2日からキャンペーンが行われています。",
+        "telop": "漢方の香り 支援集まる",
+        "title": "漢方をモードに。香りのブランド「nonu」、始めて4日で支援100万円をこえる",
+        "summary": "漢方を身近に感じてもらう新しい形として注目されています。",
         "sources": [
           {
             "name": "PR TIMES",
-            "url": "https://prtimes.jp/main/html/rd/p/000000016.000003249.html"
+            "url": "https://prtimes.jp/main/html/rd/p/000000010.000182117.html"
           }
         ]
       }
@@ -361,37 +369,37 @@ window.KURAGE_NEWS = {
     "aroma": [
       {
         "region": "日本",
-        "telop": "冬の街を彩る香り",
-        "title": "「消臭力」から、冬の街の輝きを表現した数量限定の香り",
-        "summary": "ホリデーシーズンに向けた香りです。",
+        "telop": "香り×脳科学",
+        "title": "香りと脳科学で「心の豊かさ」を。新しいウェルネスブランド「エイカルム」",
+        "summary": "香りを通じて、心のぜいたくを提案するとしています。",
         "sources": [
           {
-            "name": "薬事日報",
-            "url": "https://www.yakuji.co.jp/entry141980.html"
+            "name": "Yahoo!ニュース（WWDJAPAN）",
+            "url": "https://news.yahoo.co.jp/articles/b745a8b1366284784c0cee79f57aa2cc1fd73c72"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "アップルブロッサムの香り",
-        "title": "香りで始める季節じたく。「アップルブロッサム」の香りが数量限定で登場",
-        "summary": "りんごの花の、やさしく甘い香りです。",
+        "telop": "生年月日で香りえらび",
+        "title": "生年月日から香りを提案する「香格診断」",
+        "summary": "アロマ専門店のNoëlが始めたサービスです。",
         "sources": [
           {
             "name": "PR TIMES",
-            "url": "https://prtimes.jp/main/html/rd/p/000002042.000025284.html"
+            "url": "https://prtimes.jp/main/html/rd/p/000000008.000140614.html"
           }
         ]
       },
       {
-        "region": "日本",
-        "telop": "ロールオンの香油",
-        "title": "オーガニック精油を3％入れたロールオンの香油、追加販売",
-        "summary": "初回分が完売し、東京と長野でポップアップのお店も開きます。",
+        "region": "世界",
+        "telop": "ゼラニウムの香り",
+        "title": "台湾の人気アロマに使われるゼラニウム",
+        "summary": "バラに似た甘い香りで、「ローズゼラニウム」とも呼ばれます。",
         "sources": [
           {
-            "name": "PR TIMES（AWA Olfactory）",
-            "url": "https://prtimes.jp/main/html/rd/p/000000010.000137117.html"
+            "name": "Yahoo!ニュース（Hanako Web）",
+            "url": "https://news.yahoo.co.jp/articles/269dc43d646fcea12fd0d7052c27d2f8b6007e78"
           }
         ]
       }
@@ -399,40 +407,40 @@ window.KURAGE_NEWS = {
     "sinary": [
       {
         "region": "日本",
-        "telop": "コラーゲンCJはゆず味",
-        "title": "コラーゲンゼリー「COLLAGEN CJ」は、国産ゆずを使ったさわやかな味",
-        "summary": "1本にコラーゲンペプチド4,000mgと、プロテオグリカン・コラーゲン複合体40mg。毎日続けやすい1箱31本入りです。",
-        "detail": "話したくなる豆知識：ゆずの生産量は高知県が日本一で、全国の半分ほどをつくっているといわれます。",
-        "sources": [
-          {
-            "name": "シナリー公式サイト",
-            "url": "https://www.sinary.com/"
-          }
-        ]
-      },
-      {
-        "region": "日本",
-        "telop": "メロンのプラセンタ",
-        "title": "CJに入っている「植物プラセンタ」は、メロンの胎座から",
-        "summary": "胎座は、果物の中で種がくっついている部分のこと。植物の生命力にあやかった成分です。",
-        "detail": "話したくなる豆知識：メロンの種のまわりのふわふわした部分が「胎座」。実はいちばん甘いところともいわれます。",
-        "sources": [
-          {
-            "name": "シナリー公式サイト",
-            "url": "https://www.sinary.com/"
-          }
-        ]
-      },
-      {
-        "region": "日本",
-        "telop": "5つの約束③",
-        "title": "シナリーの5つの約束③「自然由来の原料のよさを活かす」",
-        "summary": "植物などの自然の力を、そのまま肌に届ける。100％脱石油のシナリーらしい約束です。",
-        "detail": "話したくなる豆知識：化粧品に使われる植物油は、種類ごとに肌なじみや軽さがちがい、組み合わせで使い心地が変わります。",
+        "telop": "5つの約束④",
+        "title": "シナリーの5つの約束④「肌本来の力を大切にし、効能をうたいすぎない」",
+        "summary": "肌がもともと持っている力を信じる。ていねいで誠実なものづくりの姿勢です。",
+        "detail": "話したくなる豆知識：肌の表皮は、およそ4週間で生まれかわるといわれます。これを「ターンオーバー」と呼びます。",
         "sources": [
           {
             "name": "シナリー販社サイト",
             "url": "http://merumo.sinary.com/About/Sinary"
+          }
+        ]
+      },
+      {
+        "region": "日本",
+        "telop": "宝石のような石鹸",
+        "title": "シノワーズA1は、熟成させて磨き上げた「宝石のような」高保湿石鹸",
+        "summary": "公式サイトでそう紹介されている、シナリーのこだわりの石鹸です。100gで税込3,520円、旅行用の25gもあります。",
+        "detail": "話したくなる豆知識：手づくりの石鹸は、つくったあと数週間ねかせて水分をとばす「熟成」で、使い心地がよくなるといわれます。",
+        "sources": [
+          {
+            "name": "シナリー公式サイト（シノワーズ A1）",
+            "url": "https://sinary.com/products/item.aspx?id=A1RN"
+          }
+        ]
+      },
+      {
+        "region": "日本",
+        "telop": "呼吸器のしくみ①",
+        "title": "呼吸器のしくみ①：鼻は空気の「加湿器」",
+        "summary": "鼻は吸った空気を温め、湿らせ、ほこりをこしとってから肺へ送ります。お部屋の香りも、まず鼻から届きます。シナリーのパルファンは天然の精油の香りで、お部屋にも使えます。",
+        "detail": "話したくなる豆知識：においを感じる細胞は、鼻のいちばん奥の天井にある、切手1枚ほどの広さの場所に集まっています。",
+        "sources": [
+          {
+            "name": "シナリー公式サイト（パルファン）",
+            "url": "https://www.sinary.com/products/GoodsList?category=FRAGRANCE"
           }
         ]
       }
@@ -440,37 +448,37 @@ window.KURAGE_NEWS = {
     "realestate": [
       {
         "region": "日本",
-        "telop": "40・50年ローンを監視",
-        "title": "金融庁が「40年・50年ローン」を監視へ。投資家は借り入れの見直しを",
-        "summary": "返済期間がとても長いローンが増えていることへの対応です。",
+        "telop": "LPガス 利益供与ダメ",
+        "title": "LPガス会社から賃貸オーナーへの利益の提供は一切認めない方向へ",
+        "summary": "資源エネルギー庁が方向転換したと報じられています。設備の無料提供などを受けている物件は見直しが必要になりそうです。",
         "sources": [
           {
             "name": "健美家",
-            "url": "https://www.kenbiya.com/ar/"
+            "url": "https://www.kenbiya.com/ar/ns/"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "家賃改定は話し合いから",
-        "title": "家賃の値上げは、まず大家さんと借りる人の話し合いから",
-        "summary": "大家には値上げを申し入れる権利があり、借りる人にも断る自由があると解説されています。",
+        "telop": "空き家は早めの相談",
+        "title": "空き家は早めに家族で話し合うのが大切",
+        "summary": "石川県でも空き家率が15.6％。貸す・売る・活かすなどの選択肢を、元気なうちに考えておきましょう。",
         "sources": [
           {
-            "name": "Yahoo!ニュース（THE GOLD ONLINE）",
-            "url": "https://news.yahoo.co.jp/articles/61f8460b53414431283d856ee9b868e9a69dd05f"
+            "name": "Yahoo!ニュース（石川テレビ）",
+            "url": "https://news.yahoo.co.jp/articles/a2f1c439126df04917dc666c4399b888367b418d"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "前の持ち主の滞納管理費",
-        "title": "中古マンションを買ったら、前の持ち主が滞納した管理費を請求された",
-        "summary": "法律では、買った人も支払う義務を負う場合があります。購入前に管理費の滞納がないか確かめることが大切です。",
+        "telop": "渋谷30分の安い駅",
+        "title": "渋谷駅から30分以内で家賃が安い駅ランキング、川崎エリアが上位",
+        "summary": "住む場所を選ぶときの参考になる調査です。",
         "sources": [
           {
-            "name": "Yahoo!ニュース（ファイナンシャルフィールド）",
-            "url": "https://news.yahoo.co.jp/articles/fdf8691321ca5b7f256f44001c10a8c046b2aa89?page=2"
+            "name": "SUUMOジャーナル（Yahoo!ニュース）",
+            "url": "https://news.yahoo.co.jp/media/suumoj"
           }
         ]
       }
@@ -478,9 +486,21 @@ window.KURAGE_NEWS = {
     "nutrition": [
       {
         "region": "世界",
-        "telop": "全粒粉パンで血糖",
-        "title": "白いパンを全粒粉パンに替えると、血糖が上がりにくく",
-        "summary": "糖尿病予備群の人が2週間続けたところ、血糖の上がり方が27％小さくなりました（人での試験ですが、期間は短め）。",
+        "telop": "運動は食事より寿命に",
+        "title": "寿命とのつながりは、食事よりも運動のほうがずっと強かった",
+        "summary": "どちらも大切ですが、体を動かすことの大事さがよくわかる研究です（観察研究で、エビデンスは中くらい）。",
+        "sources": [
+          {
+            "name": "ナゾロジー",
+            "url": "https://nazology.kusuguru.co.jp/archives/212542/3"
+          }
+        ]
+      },
+      {
+        "region": "世界",
+        "telop": "全粒粉のパンに替える",
+        "title": "白いパンを全粒粉パンに替えると、血糖が上がりにくくなる",
+        "summary": "全粒粉には、食物繊維やビタミンB群、ミネラルが多くふくまれます（人での短い期間の試験です）。",
         "sources": [
           {
             "name": "ナゾロジー",
@@ -490,25 +510,13 @@ window.KURAGE_NEWS = {
       },
       {
         "region": "日本",
-        "telop": "高カカオで筋肉量",
-        "title": "高カカオのチョコで、シニアの筋肉量がふえる可能性",
-        "summary": "明治などが確認したと報じられています（初期の研究で、エビデンスはまだ弱め）。",
+        "telop": "冬至までにかぼちゃ",
+        "title": "冬のかぼちゃは、βカロテンが豊富",
+        "summary": "βカロテンは体の中でビタミンAに変わります。油と一緒にとると吸収されやすくなります（よく知られた栄養のしくみです）。",
         "sources": [
           {
-            "name": "Yahoo!ニュース（日本食糧新聞）",
-            "url": "https://news.yahoo.co.jp/articles/2ef786b6e4c76a752f2fe2e2ed536ee876d7a3a8"
-          }
-        ]
-      },
-      {
-        "region": "世界",
-        "telop": "食事と運動で糖尿病が改善",
-        "title": "若くして2型糖尿病になった人、低カロリー食と運動の24週間で半数以上が「寛解」",
-        "summary": "薬に頼らず、食事と運動で血糖が正常に近づいた人が多かったという研究です（人での試験）。",
-        "sources": [
-          {
-            "name": "ナゾロジー",
-            "url": "https://nazology.kusuguru.co.jp/archives/203350/2"
+            "name": "日本気象協会 tenki.jp",
+            "url": "https://tenki.jp/suppl/k_mochizuki/2024/12/19/32557.html"
           }
         ]
       }
@@ -516,75 +524,75 @@ window.KURAGE_NEWS = {
     "spiritual": [
       {
         "region": "日本",
-        "telop": "戌の日の訂正",
-        "title": "きのう「30日は戌の日」とお伝えしましたが、まちがいでした",
-        "summary": "11月の戌の日は8日と20日で、次は12月2日です。おわびして訂正します。",
+        "telop": "今日は一粒万倍日",
+        "title": "今日12月1日は「一粒万倍日」。ほかにも吉日が5つ重なる日",
+        "summary": "友引で、天恩日・母倉日なども重なります。何かを始めるのによい日といわれます。",
         "sources": [
           {
             "name": "ベストカレンダー",
-            "url": "https://bestcalendar.jp/koyomi/inu-no-hi"
+            "url": "https://bestcalendar.jp/2026/12"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "いいおしりの日",
-        "title": "11月30日は「いいおしりの日」",
-        "summary": "「いい（11）おしり（30）」のごろあわせです。体をいたわる日にしてみては。",
+        "telop": "今日から師走",
+        "title": "今日から12月、師走",
+        "summary": "1年の締めくくりの月。少しずつ身の回りを整えて、新しい年を迎えましょう。",
         "sources": [
           {
             "name": "ベストカレンダー",
-            "url": "https://bestcalendar.jp/dates/kinenbi/4954"
+            "url": "https://bestcalendar.jp/2026/12"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "11月最後の日",
-        "title": "今日で11月もおしまい。あすから師走",
-        "summary": "師走は、お坊さん（師）も走りまわるほど忙しい月、という説があります。",
+        "telop": "下弦の月",
+        "title": "今日は下弦の月。月が半分欠けて見える日",
+        "summary": "満月から新月へ向かう途中で、整理や手放しに向く時期だといわれます。",
         "sources": [
           {
             "name": "ベストカレンダー",
-            "url": "https://bestcalendar.jp/2026/11"
+            "url": "https://bestcalendar.jp/2026/12"
           }
         ]
       }
     ],
     "legend": [
       {
-        "region": "日本",
-        "telop": "「白星」の由来",
-        "title": "勝ちを「白星」というのは、相撲の星取表から",
-        "summary": "勝ちは白い丸、負けは黒い丸で記録したことから来ています。",
+        "region": "世界",
+        "telop": "あおる見出しは逆効果",
+        "title": "あおるように書くと、本当の情報のほうが信頼を落とす",
+        "summary": "大げさな書き方は、正しい情報でも信じてもらえなくなるという研究です。",
         "sources": [
           {
-            "name": "Yahoo!ニュース（スポニチ）",
-            "url": "https://news.yahoo.co.jp/articles/e1f8e19d5998ba58113ad8ea9ddab16211526982"
+            "name": "ナゾロジー",
+            "url": "https://nazology.kusuguru.co.jp/archives/212815"
           }
         ]
       },
       {
         "region": "世界",
-        "telop": "寄生虫がネズミを目立たせる",
-        "title": "寄生虫が、すみかのネズミを「吸血虫のエサ」として目立たせていた",
-        "summary": "まるで都市伝説のようですが、研究で確かめられた話です。",
+        "telop": "黄金とエメラルドの壺",
+        "title": "南米ムイスカ文明の奉納壺から、意外な事実がわかった",
+        "summary": "「エル・ドラード（黄金郷）」伝説のもとになったといわれる文明です。6つの壺のうち3つに金とエメラルドが入っていました。",
         "sources": [
           {
             "name": "ナゾロジー",
-            "url": "https://nazology.kusuguru.co.jp/archives/211669"
+            "url": "https://nazology.kusuguru.co.jp/archives/212753"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "師走の語源はなぞ",
-        "title": "「師走」の語源は、実ははっきりしていない",
-        "summary": "「お坊さんが走る」説のほかにも、「年が果てる（としはつる）」から来た説など、いくつもの説があります。",
+        "telop": "映画の日",
+        "title": "12月1日は「映画の日」",
+        "summary": "日本で映画が初めて一般に公開されたことにちなむ、とされる記念日です。",
         "sources": [
           {
             "name": "ベストカレンダー",
-            "url": "https://bestcalendar.jp/2026/11"
+            "url": "https://bestcalendar.jp/dates/kinenbi/4959"
           }
         ]
       }
@@ -592,13 +600,13 @@ window.KURAGE_NEWS = {
     "season": [
       {
         "region": "日本",
-        "telop": "新巻きザケが寒風に",
-        "title": "富山で新巻きザケ600本が寒風にゆれる",
-        "summary": "冬の風物詩です。北陸は冬型の天気で、雷や突風にも注意が必要です。",
+        "telop": "12月 寒さ本番",
+        "title": "今日から12月。北陸では寒ブリの季節が本番に",
+        "summary": "石川では最高級ブリ「煌」の初競りがあり、冬の味覚がそろってきました。",
         "sources": [
           {
-            "name": "富山新聞",
-            "url": "https://hokkoku.co.jp/articles/-/2305428"
+            "name": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261130de83508"
           }
         ]
       }
