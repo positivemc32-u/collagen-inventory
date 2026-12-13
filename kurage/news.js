@@ -7,42 +7,42 @@
 // 「四季と暦」は、節気と旬をアプリが自動で足すので、ここには季節のニュースを1件だけ入れます。
 // =============================================================
 window.KURAGE_NEWS = {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "sections": {
     "today": [
       {
         "region": "世界",
-        "telop": "米ロ 年末年始に停戦",
-        "title": "米ロ首脳が電話会談、ウクライナで年末年始などに一時停戦することで合意",
-        "summary": "ロシア正教のクリスマスにもあわせた一時的な停戦です。その後の和平につながるかが注目されます。",
+        "telop": "米中首脳会談は15日",
+        "title": "トランプ大統領と習近平国家主席、15日に夕食を交えて会談へ",
+        "summary": "アメリカで開かれるG20にあわせたもので、今年4回目の米中首脳会談です。",
         "sources": [
           {
             "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261212de90508"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261213de90733"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "サントリー出荷再開",
-        "title": "サイバー攻撃で出荷を止めていたサントリー、代わりのシステムで出荷を再開",
-        "summary": "11日に出荷を止めていましたが、12日朝から再開しました。",
+        "telop": "ANAに不正アクセス",
+        "title": "全日空の会員向けサービスに不正アクセス、オンラインチェックインなどを停止",
+        "summary": "情報が流出したかどうかは調査中です。会社からの案内を確認しましょう。",
         "sources": [
           {
             "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261212de90540"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261213de90770"
           }
         ]
       },
       {
-        "region": "日本",
-        "telop": "激しい雨に注意",
-        "title": "低気圧が九州南部から東へ、13日夕方から14日午前に激しい雨のおそれ",
-        "summary": "土砂災害や低い土地の浸水、川の増水に十分注意してください。",
+        "region": "世界",
+        "telop": "ウクライナの厳しい冬",
+        "title": "ウクライナでエネルギー施設への攻撃が続き、「最も命が脅かされる冬」に",
+        "summary": "停電が深刻になっています。年末年始の一時停戦の合意が守られるかも注目されます。",
         "sources": [
           {
             "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261212de90627"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261213de90731"
           }
         ]
       }
@@ -50,37 +50,37 @@ window.KURAGE_NEWS = {
     "ishikawa": [
       {
         "region": "日本",
-        "telop": "仮設でクリスマス会",
-        "title": "穴水町の仮設住宅団地で、ひと足早いクリスマス会",
-        "summary": "能登半島地震で被災した住民たちが、歌声を披露しました。",
+        "telop": "冬用タイヤ装着77%",
+        "title": "石川県内の冬用タイヤの装着率は77%にとどまる",
+        "summary": "国土交通省や県などが今月1日に高速道路や国道で調べました。雪の前に早めの準備を。",
         "sources": [
           {
             "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261212de90618"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261213de90824"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "ボーナス後の週末",
-        "title": "ボーナス支給後の最初の週末、金沢のまちなかが買い物客でにぎわう",
-        "summary": "「メリハリ消費」で、値段の高い商品の売れ行きも好調だったと報じられています。",
+        "telop": "能登へ1万本ノック",
+        "title": "輪島市で、地元ゆかりの元スポーツ選手が子どもたちに「1万本ノック」",
+        "summary": "能登半島地震からの復興を応援するスポーツイベントです。",
         "sources": [
           {
-            "name": "北國新聞",
-            "url": "https://hokkoku.co.jp/articles/-/2319849"
+            "name": "NHKニュース",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261213de90903"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "ヒツジと年賀状写真",
-        "title": "いしかわ動物園で、来年の干支「未」にちなんだヒツジとの年賀状撮影",
-        "summary": "能美市のいしかわ動物園で12日に始まり、13日、19日、20日にも開かれます。",
+        "telop": "ツエーゲン 年内最終戦",
+        "title": "ツエーゲン金沢、年内最終戦で熊本に0-2で敗れる",
+        "summary": "熊本市のえがお健康スタジアムで戦いました。",
         "sources": [
           {
             "name": "北國新聞",
-            "url": "https://www.hokkoku.co.jp/articles/-/2319497"
+            "url": "https://hokkoku.co.jp/articles/-/2320065"
           }
         ]
       }
@@ -88,37 +88,41 @@ window.KURAGE_NEWS = {
     "kosodate": [
       {
         "region": "日本",
-        "telop": "小1の壁に新休暇",
-        "title": "さいたま市、小学生の子を持つ職員向けに「子育て部分休暇制度」をつくる方針",
-        "summary": "「小1の壁」に対応し、職員が働き続けられるようにするねらいです。",
+        "telop": "日本版DBS 2028年度に",
+        "title": "性犯罪歴を確認する「日本版DBS」、システムの作り直しで運用開始は2028年度に",
+        "summary": "制度は12月25日に始まりますが、当面は書類での確認になります。事業者からは戸惑いの声も出ています。",
         "sources": [
           {
             "name": "Yahoo!ニュース",
-            "url": "https://news.yahoo.co.jp/articles/4ff42ef722c7a3ce4a61d93e1f22db0438782603"
+            "url": "https://news.yahoo.co.jp/articles/cb92bfd50caa39731edd7ceb7e172ca4be5d6086"
+          },
+          {
+            "name": "Yahoo!ニュース",
+            "url": "https://news.yahoo.co.jp/articles/fc37cc53fb9a7ea9301d93be46c15d7f86055680"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "学童保育料 11倍差",
-        "title": "学童保育料、県庁所在市で最高の大阪市は月2万2000円、長野市の11倍",
-        "summary": "東京都区部は月5500円でした。住む場所によって、負担に大きな差があります。",
+        "telop": "闇バイトをゲームで",
+        "title": "東京・国分寺市で、ゲームを通して「闇バイト」の危険を学ぶ催し",
+        "summary": "東京都と警視庁が開き、小学生や中高生、先生など約50人が参加しました。家庭でも話題にしたいですね。",
         "sources": [
           {
-            "name": "Yahoo!ニュース",
-            "url": "https://news.yahoo.co.jp/articles/862267fb19cad5dd32a2bb25432dc5f6a3ca30ae"
+            "name": "NHKニュース",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261213de90942"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "食事中に立つ子",
-        "title": "子どもが食事中にすぐ立つ、食べてくれない…見落としがちな原因とは",
-        "summary": "上級食育アドバイザーが、意外なポイントを解説しています。",
+        "telop": "手作りのクリスマス",
+        "title": "保育園のクリスマス会に向けて、ママが用意した手作りの品が「売り物みたい」と話題",
+        "summary": "わが子のための工夫に、たくさんの共感が集まっています。",
         "sources": [
           {
             "name": "Yahoo!ニュース",
-            "url": "https://news.yahoo.co.jp/articles/643abb7fa2ef68485f35786b4e5b0a9f9b439dbc"
+            "url": "https://news.yahoo.co.jp/articles/a222d6da8230ffac40459013a224450088f3e154"
           }
         ]
       }
@@ -126,38 +130,37 @@ window.KURAGE_NEWS = {
     "kids": [
       {
         "region": "日本",
-        "telop": "日韓でキムチづくり",
-        "title": "埼玉・日高市で、地元の小学生と韓国学校の子どもたちがキムチづくり",
-        "summary": "いっしょに料理をして、交流を深めました。",
-        "world": "キムチづくりは韓国で「キムジャン」と呼ばれ、ユネスコの無形文化遺産にもなっています。",
+        "telop": "年賀状の書き方",
+        "title": "長野・松川町の小学校で、年賀状の書き方を学ぶ特別授業",
+        "summary": "新しい年のあいさつを、自分の言葉で書いてみました。",
         "sources": [
           {
             "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261212de90709"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261212de90722"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "5mのジャンボ門松",
-        "title": "静岡・掛川市の小学校で、高さおよそ5メートルの「ジャンボ門松」を飾りつけ",
-        "summary": "新しい年をむかえる準備です。",
+        "telop": "八代でキッズフェスタ",
+        "title": "7月の地震で被害を受けた熊本・八代市で、いろいろな仕事を体験できる催し",
+        "summary": "子どもたちに楽しい時間を過ごしてもらおうと開かれました。",
         "sources": [
           {
             "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261212de90590"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261213de90863"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "サンタがケーキを",
-        "title": "高知市の子ども食堂で、サンタクロースがクリスマスケーキをプレゼント",
-        "summary": "物価高が続く中、子どもたちに笑顔を届けました。",
+        "telop": "伊江島でゴルフ大会",
+        "title": "沖縄・伊江島で小中学生のゴルフ大会",
+        "summary": "沖縄県内や北海道からも子どもたちが集まり、練習の成果を競いました。",
         "sources": [
           {
             "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261212de90628"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261213de90890"
           }
         ]
       }
@@ -165,44 +168,40 @@ window.KURAGE_NEWS = {
     "sports": [
       {
         "region": "日本",
-        "telop": "島田麻央 初優勝",
-        "title": "フィギュアGPファイナル女子、島田麻央が日本歴代最高247.42点で初優勝",
-        "summary": "中井亜美が2位、千葉百音が3位で、日本女子が史上初めて表彰台を独占しました。",
-        "detail": "島田選手はトリプルアクセルと4回転トーループの両方を跳べる18歳。シニア1年目の優勝は浅田真央さん、紀平梨花さんに続く快挙です。",
+        "telop": "東海大 4年ぶりV",
+        "title": "バスケットボール全日本大学選手権、男子は東海大が4年ぶり8度目の優勝",
+        "summary": "決勝で中央大に69-59で勝ちました。MVPは轟琉維選手です。",
+        "detail": "バスケは1チーム5人で、10分を4回戦います。遠くから決めるシュートは3点になります。",
         "sources": [
           {
             "name": "Yahoo!ニュース",
-            "url": "https://news.yahoo.co.jp/articles/1d575cb2d8c9a91574ea7261153bb903aac7c526"
-          },
-          {
-            "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261212de90698"
+            "url": "https://news.yahoo.co.jp/articles/aa47f286a072b9575d35d320c5b2873aa25ecaee"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "技術点は90点超え",
-        "title": "島田麻央のフリーは技術点91.71点、出場6人の中で唯一の90点超え",
-        "summary": "フリーも162.31点で1位。ショート、フリー、合計のすべてで日本歴代最高を更新しました。",
-        "detail": "フィギュアの点数は、ジャンプなどの技の「技術点」と、表現などの「演技構成点」を足して決まります。",
+        "telop": "東京医療保健大 連覇",
+        "title": "女子は東京医療保健大が白鷗大を77-66で破り、2年連続8度目の優勝",
+        "summary": "最優秀選手賞には後藤音羽選手が選ばれました。",
+        "detail": "大学バスケの日本一を決める大会で、ここからプロのBリーグやWリーグへ進む選手も多くいます。",
         "sources": [
           {
             "name": "Yahoo!ニュース",
-            "url": "https://news.yahoo.co.jp/articles/fa5734f222d81767e4bc92f1e8fca0481119c92c"
+            "url": "https://news.yahoo.co.jp/articles/ebfd705f25dd00722741f544d5128d6f48078ca9"
           }
         ]
       },
       {
         "region": "世界",
-        "telop": "なでしこはG組",
-        "title": "2027年女子W杯の組み合わせ決定、なでしこジャパンはオランダ、メキシコ、アルジェリアと同じG組",
-        "summary": "大会は南米で初めて、ブラジルで開かれます。初戦は6月28日です。",
-        "detail": "なでしこジャパンは2011年大会で優勝。オランダには2019年大会で敗れており、雪辱をめざします。",
+        "telop": "カルデラノ年間王者",
+        "title": "卓球WTTファイナルズ、カルデラノが戸上隼輔との激戦を制し初のアジア勢以外の王者",
+        "summary": "決勝はフルゲームの4-3。カルデラノは戸上選手を「信じられないほど素晴らしい選手」とたたえました。",
+        "detail": "カルデラノはブラジルの選手。卓球は長くアジアの選手が強く、アジア以外の年間王者は歴史的な出来事です。",
         "sources": [
           {
             "name": "Yahoo!ニュース",
-            "url": "https://news.yahoo.co.jp/articles/206de4334ae9dd522f99419bb4dd018559a4ea10"
+            "url": "https://news.yahoo.co.jp/articles/b72a267301e1e599e76127620a98fca5748b8876"
           }
         ]
       }
@@ -210,37 +209,37 @@ window.KURAGE_NEWS = {
     "music": [
       {
         "region": "日本",
-        "telop": "スパフル 5周年企画",
-        "title": "THE SUPER FRUIT、CDデビュー5周年に向けた企画「DXスパフル」が始動",
-        "summary": "両国国技館でのワンマンライブで発表され、来年8月31日にはZepp DiverCityで記念ワンマンも予定しています。",
+        "telop": "BRADIO 活動休止へ",
+        "title": "BRADIO、2027年いっぱいで活動休止を発表",
+        "summary": "「前に進み続けるための決断をしました」とコメントしています。",
         "sources": [
           {
             "name": "音楽ナタリー",
-            "url": "https://natalie.mu/music/news/702535"
+            "url": "https://natalie.mu/music/news/702618"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "STU48 15thシングル",
-        "title": "STU48、15thシングルを3月10日に発売",
-        "summary": "3人が「トライアングルセンター」をつとめます。広島での10周年イベントで発表されました。",
+        "telop": "OWV 初の武道館",
+        "title": "OWV、9月30日に初の日本武道館公演、4thアルバム「TETRA」も発売",
+        "summary": "アルバムは3月17日に発売されます。",
         "sources": [
           {
             "name": "音楽ナタリー",
-            "url": "https://natalie.mu/music/news/702564"
+            "url": "https://natalie.mu/music/news/702645"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "真矢さんをしのぶ",
-        "title": "LUNA SEA真矢さんをしのぶトリビュートライブ「真矢祭」が横浜アリーナで",
-        "summary": "西川貴教さん、吉川晃司さん、大黒摩季さんら多くの仲間が集まりました。",
+        "telop": "レトロリロン吉報",
+        "title": "レトロリロン、ホーンとコーラス隊を迎えたライブで初のアリーナワンマンを発表",
+        "summary": "来年11月に初めてのアリーナ公演を行います。",
         "sources": [
           {
             "name": "音楽ナタリー",
-            "url": "https://natalie.mu/music/news/702544"
+            "url": "https://natalie.mu/music/news/701432"
           }
         ]
       }
@@ -248,37 +247,38 @@ window.KURAGE_NEWS = {
     "science": [
       {
         "region": "世界",
-        "telop": "悲鳴で仲間が助ける",
-        "title": "閉じ込められたブタが鳴き声を上げると、仲間が扉を開ける率が2倍以上に",
-        "summary": "ドイツの研究で、鳴き声が仲間に助けを求めるサインになっている可能性が示されました。",
+        "telop": "量子通信の壁を突破",
+        "title": "「中継器がないと越えられない」とされた量子通信の壁を突破",
+        "summary": "信号を増やす装置を、受け取る側ではなく通信路の途中に置くと、成功する確率が大きく上がりました。",
         "sources": [
           {
             "name": "ナゾロジー",
-            "url": "https://nazology.kusuguru.co.jp/archives/216736"
+            "url": "https://nazology.kusuguru.co.jp/archives/217567"
           }
         ]
       },
       {
         "region": "世界",
-        "telop": "チンパンジーの封印",
-        "title": "チンパンジーは大昔のウイルスに脳の遺伝子を「封印」され、ヒトは免れた",
-        "summary": "チンパンジーだけにある遺伝子の区画が、働きをおさえる目印でおおわれていました。",
+        "telop": "犬も長生きの地域",
+        "title": "人が長生きする地域ほど、犬も長生きする傾向",
+        "summary": "暮らす環境が、人とペットの両方の健康に関わっている可能性があります。",
         "sources": [
           {
             "name": "ナゾロジー",
-            "url": "https://nazology.kusuguru.co.jp/archives/216349"
+            "url": "https://nazology.kusuguru.co.jp/archives/216679"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "八代に大地震の跡",
-        "title": "熊本・八代で過去の大地震の痕跡を発見、海と陸の断層が連動した可能性も",
-        "summary": "過去の地震を知ることは、これからの備えにつながります。",
+        "telop": "ふたご座流星群",
+        "title": "ふたご座流星群が14日夜にピーク、今年は3年ぶりの好条件",
+        "summary": "14日23時ごろに極大。月が21時ごろに沈むので、それ以降が見やすくなります。",
+        "world": "ふたご座流星群は、しぶんぎ座・ペルセウス座と並ぶ「三大流星群」の一つです。",
         "sources": [
           {
-            "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261212de90653"
+            "name": "国立天文台",
+            "url": "https://www.nao.ac.jp/astro/sky/2026/12-topics02.html"
           }
         ]
       }
@@ -286,40 +286,40 @@ window.KURAGE_NEWS = {
     "anatomy": [
       {
         "region": "世界",
-        "telop": "体の伸び縮みと不安",
-        "title": "体の「伸び縮み」を感じるセンサーが鈍い人ほど、不安が強い傾向",
-        "summary": "米国の研究で、心臓の動きや血圧の小さな変化を感じ取るしくみとの関係が考えられています。",
-        "detail": "体の中の状態を感じる感覚を「内受容感覚」といい、心臓の鼓動や空腹などを脳に伝えています。",
+        "telop": "酔い覚ましカプセル",
+        "title": "腸の中でお酒を分解する「酔い覚ましカプセル」が開発された",
+        "summary": "お酒のアルコールは胃や腸の壁からすばやく血の中に入ります。その前に腸で分解するというアイデアです。",
+        "detail": "アルコールの多くは肝臓で分解されますが、一度に処理できる量には限りがあります。",
         "sources": [
           {
             "name": "ナゾロジー",
-            "url": "https://nazology.kusuguru.co.jp/archives/217565"
+            "url": "https://nazology.kusuguru.co.jp/archives/216483"
           }
         ]
       },
       {
         "region": "世界",
-        "telop": "筋トレ後の氷風呂",
-        "title": "筋トレのたびに氷風呂に入る人ほど、筋肉がつきにくい可能性",
-        "summary": "冷やすことで、筋肉が育つための反応がおさえられるかもしれないと考えられています。",
-        "detail": "筋肉は、運動で受けた小さな負担を修復するときに、少しずつ太く強くなります。",
+        "telop": "ネズミが吐けない訳",
+        "title": "ネズミがほかの動物のように吐けないのは、胃の入口の「逆流止め」がかたいからか",
+        "summary": "過去約100年の研究を見直し、胃を押す力よりも、入口を開けきれない体のつくりが決め手と考えられました。",
+        "detail": "人の胃の入口は「噴門（ふんもん）」と呼ばれ、ふだんは食べ物が逆もどりしないように閉じています。",
         "sources": [
           {
             "name": "ナゾロジー",
-            "url": "https://nazology.kusuguru.co.jp/archives/215543"
+            "url": "https://nazology.kusuguru.co.jp/archives/216805"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "胃のしくみ",
-        "title": "12月13日は「胃に胃散の日」。胃は食べ物をためて少しずつ送り出す袋",
-        "summary": "胃の壁の筋肉が動いて食べ物を胃液とまぜ、どろどろにしてから腸へ送ります。",
-        "world": "胃の内側は粘液でおおわれていて、強い酸の胃液から自分自身を守っています。",
+        "telop": "目が暗さに慣れる",
+        "title": "流星を見るときは、目が暗さに慣れるまで15分ほど待つのがコツ",
+        "summary": "暗い所では、目の網膜で暗さに強い細胞が少しずつ働き出し、見える星が増えていきます。",
+        "world": "暗さに目が慣れることを「暗順応」といい、完全に慣れるには30分ほどかかるともいわれます。",
         "sources": [
           {
-            "name": "ベストカレンダー",
-            "url": "https://bestcalendar.jp/dates/kinenbi/5073"
+            "name": "国立天文台",
+            "url": "https://www.nao.ac.jp/astro/sky/2026/12-topics02.html"
           }
         ]
       }
@@ -327,39 +327,39 @@ window.KURAGE_NEWS = {
     "phyto": [
       {
         "region": "日本",
-        "telop": "青黛から新薬候補",
-        "title": "生薬「青黛（せいたい）」をもとにした新しい薬の候補、最初の治験が始まる",
-        "summary": "大阪の病院で、安全性を確かめる第I相の医師主導治験として投与が始まりました。",
-        "detail": "青黛は、藍（あい）の仲間の植物からつくられる、深い青色の生薬です。",
+        "telop": "大きな獅子ゆず風呂",
+        "title": "箱根小涌園ユネッサンで、冬至の22日に「獅子ゆず風呂」と「ゆず湯」",
+        "summary": "大きな獅子ゆずを約100個浮かべます。",
+        "detail": "獅子ゆずは、ゆずの名がつきますが、ブンタンの仲間とされる大きな果実です。",
         "sources": [
           {
             "name": "PR TIMES",
-            "url": "https://prtimes.jp/main/html/rd/p/000000296.000035073.html"
+            "url": "https://prtimes.jp/main/html/rd/p/000001268.000001368.html"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "漢方の原料植物",
-        "title": "摂南大学の研究者らが、漢方薬の原料になる植物について新しい知見",
-        "summary": "原料植物を深く知ることは、品質のよい生薬づくりにつながります。",
+        "telop": "ゆずを譲って",
+        "title": "極楽湯で、冬至の22日に「ゆず湯」、ゆずを持ちこむと入浴無料券がもらえるキャンペーンも",
+        "summary": "全国の極楽湯・RAKU SPAグループ39店舗で行われます。",
         "sources": [
           {
             "name": "PR TIMES",
-            "url": "https://prtimes.jp/main/html/rd/p/000000036.000040230.html"
+            "url": "https://prtimes.jp/main/html/rd/p/000000286.000108434.html"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "キハダの樹皮の力",
-        "title": "生薬にもなる「オウバクエキス」を配合したハーブローション",
-        "summary": "オウバクは、ミカン科の木「キハダ」の樹皮からとれる黄色い生薬です（5月のリニューアル発売）。",
-        "detail": "キハダの樹皮の内側はあざやかな黄色で、昔は染め物にも使われてきました。",
+        "telop": "余ったゆずを活用",
+        "title": "捨てられるかもしれない「ゆず」を集めて、冬至の生ゆず湯に",
+        "summary": "京都や滋賀の店舗で、地域から譲り受けたゆずを使います。",
+        "world": "冬至にゆず湯に入ると風邪をひかないという言い伝えがあり、江戸時代から続く習慣とされます。",
         "sources": [
           {
             "name": "PR TIMES",
-            "url": "https://prtimes.jp/main/html/rd/p/000000174.000076897.html"
+            "url": "https://prtimes.jp/main/html/rd/p/000000025.000036349.html"
           }
         ]
       }
@@ -367,37 +367,37 @@ window.KURAGE_NEWS = {
     "aroma": [
       {
         "region": "日本",
-        "telop": "さるべきにやの香り",
-        "title": "IDÉEから、ルームフレグランス「さるべきにや」シリーズが新発売",
-        "summary": "部屋に香りを広げて、くつろぎの時間を演出します。",
+        "telop": "香りを2本選ぶ",
+        "title": "京都・寺町の香りの相談室「CABINET」、16種類から2本を選ぶクリスマスコフレ",
+        "summary": "予定数量に達し次第終了です。",
         "sources": [
           {
             "name": "PR TIMES",
-            "url": "https://prtimes.jp/main/html/rd/p/000001883.000000987.html"
+            "url": "https://prtimes.jp/main/html/rd/p/000000003.000181384.html"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "白い紅茶とタイム",
-        "title": "天然精油100％「ホワイトティー＆タイム ナチュラル」のアロマヘアオイル",
-        "summary": "髪につやを与えながら、やさしい香りを楽しめます。",
+        "telop": "人気4種の香り",
+        "title": "フレグランスメゾン「ジュリエット ハズ ア ガン」、人気4種の香りを詰めたクリスマスコフレ",
+        "summary": "数量限定で発売されています。",
         "sources": [
           {
             "name": "PR TIMES",
-            "url": "https://prtimes.jp/main/html/rd/p/000000262.000023783.html"
+            "url": "https://prtimes.jp/main/html/rd/p/000000868.000003907.html"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "ジャスミンの精油",
-        "title": "天然100％のアロマオイル「ジャスミン」が新発売",
-        "summary": "深く温かみのあるフローラルな香りです。ジャスミンは「香りの王様」とも呼ばれます。",
+        "telop": "柚子湯から生まれた",
+        "title": "OSAJIが、冬至の柚子湯から着想を得た「Yuzu」シリーズを数量限定発売",
+        "summary": "ゆずのさわやかな香りで、冬のケアの時間を楽しめます。",
         "sources": [
           {
             "name": "PR TIMES",
-            "url": "https://prtimes.jp/main/html/rd/p/000000862.000079792.html"
+            "url": "https://prtimes.jp/main/html/rd/p/000000112.000132927.html"
           }
         ]
       }
@@ -405,40 +405,40 @@ window.KURAGE_NEWS = {
     "sinary": [
       {
         "region": "日本",
-        "telop": "スクワランはオリーブ",
-        "title": "シナリーの製品に配合されるスクワランは、オリーブ由来",
-        "summary": "スキンケアオイルの「シノワーズ MO」をはじめ、ファンデーションにも使われ、うるおいを守ります。",
-        "detail": "話したくなる豆知識：スクワランは、もともと人の皮脂にもふくまれる「スクワレン」に水素を加えて安定させた成分です。",
+        "telop": "唇にリップモイスチャー",
+        "title": "「シナリー リップモイスチャー」は、ミツロウやホホバ種子油、ハチミツなどで唇をうるおすリップ",
+        "summary": "植物エキスのオリジナルブレンドで、乾燥しやすい冬の唇にみずみずしいうるおいを与えます。",
+        "detail": "話したくなる豆知識：ミツロウは、ミツバチが巣をつくるために体から出すロウ。昔からろうそくや化粧品に使われてきました。",
         "sources": [
           {
-            "name": "シナリー公式サイト（MO）",
-            "url": "https://www.sinary.com/products/item.aspx?id=MO"
+            "name": "シナリー公式サイト（リップモイスチャー）",
+            "url": "https://www.sinary.com/products/item.aspx?id=LM"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "脱石油ってなに？②",
-        "title": "脱石油②：シナリーは、製造から使用、廃棄まで地球への負担を減らすことをめざしています",
-        "summary": "公式サイトでは、石油由来の成分を使わないことで、ものづくりのすべての段階で環境への負担をおさえると説明しています。",
-        "detail": "話したくなる豆知識：シナリーは「100年後の地球と子どもたちの未来のために」という思いを大切にしています。",
+        "telop": "呼吸器のしくみ④",
+        "title": "呼吸器のしくみ④：のどの「喉頭（こうとう）」は、空気と食べ物の通り道を切りかえる場所",
+        "summary": "飲みこむときは、ふたの役目の「喉頭蓋」と声帯がかたく閉じて、食べ物が気管に入るのを防ぎます。シナリーは、毎日吸う空気の心地よさも香りで大切にしています。",
+        "detail": "話したくなる豆知識：声は、吐く息で喉頭の声帯がふるえて生まれます。",
         "sources": [
           {
-            "name": "シナリー公式サイト（コンセプト）",
-            "url": "https://www.sinary.com/concept.aspx"
+            "name": "日本耳鼻咽喉科頭頸部外科学会",
+            "url": "https://www.jibika.or.jp/modules/disease/index.php?content_id=12"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "肌のしくみ⑥",
-        "title": "肌のしくみ⑥：肌は約4週間で生まれ変わる「ターンオーバー」",
-        "summary": "いちばん下の基底層で生まれた細胞が、だんだん上に上がり、最後は角層からはがれ落ちます。シナリーは植物の恵みで、このリズムをやさしく支えるケアを大切にしています。",
-        "detail": "話したくなる豆知識：はがれ落ちた角層は、目に見えないほど小さな「アカ」になります。",
+        "telop": "サイプレスの神話",
+        "title": "パル ガランスに香るサイプレス（イトスギ）は、ギリシャ神話に登場する木",
+        "summary": "すっと伸びる常緑樹で、清々しいウッディな香りといわれます。",
+        "detail": "話したくなる豆知識：神話では、大切な鹿を死なせて悲しんだ少年キュパリッソスが、イトスギの木に姿を変えたと語られます。",
         "sources": [
           {
-            "name": "花王（お肌ナビ）",
-            "url": "https://www.kao.com/jp/binkanhada/skin_01_04/"
+            "name": "シナリー公式サイト（フレグランス）",
+            "url": "https://www.sinary.com/products/GoodsList?category=FRAGRANCE"
           }
         ]
       }
@@ -446,37 +446,37 @@ window.KURAGE_NEWS = {
     "realestate": [
       {
         "region": "日本",
-        "telop": "築古をペット共生型に",
-        "title": "空室に悩む築古アパートを「ペット共生型」に再生する取り組み",
-        "summary": "第1弾の横浜・港南区の物件は2027年1月中に完成予定で、1月11日に見学会を開きます。",
+        "telop": "相続人なき財産1285億円",
+        "title": "相続人がいないため国のものになった財産、1285億円で2年連続1200億円超え",
+        "summary": "一人暮らしの高齢者が増える中、遺言など、元気なうちの準備が大切になっています。",
         "sources": [
           {
-            "name": "PR TIMES",
-            "url": "https://prtimes.jp/main/html/rd/p/000000001.000177956.html"
+            "name": "NHKニュース",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261213de90787"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "LPガスの利益供与",
-        "title": "LPガス業者から賃貸オーナーへの利益供与は一切ダメ、資源エネルギー庁が方針転換",
-        "summary": "賃貸住宅のオーナーや管理会社への利益供与は、一切行わない方向になったと報じられています。",
+        "telop": "新宿と八王子の家賃差",
+        "title": "新宿と八王子では、家賃の差が年間約95万円",
+        "summary": "東京23区の家賃は高止まりが続く中、都心に住む価値が問われています。",
         "sources": [
           {
-            "name": "健美家",
-            "url": "https://www.kenbiya.com/ar/ns/policy/s_other/10746.html"
+            "name": "Yahoo!ニュース",
+            "url": "https://news.yahoo.co.jp/articles/9ae0fff3a2f03aa720aaf009aee058ae1c25e983"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "預り金保証 3割知らず",
-        "title": "賃貸オーナーの約3割が、管理会社の「預り金保証制度」への加入状況を把握していない",
-        "summary": "管理会社の倒産リスクに関する調査です。家賃などを守るしくみを確認しておきたいですね。",
+        "telop": "空き地を雨庭駐車場に",
+        "title": "空き地を「雨庭」にもなる駐車場にして、賃料の空白期間を作らない工夫",
+        "summary": "社会貢献をしながら土地を活用する方法として紹介されています。",
         "sources": [
           {
             "name": "健美家",
-            "url": "https://www.kenbiya.com/ar/ns/"
+            "url": "https://www.kenbiya.com/ar/ns/for_rent/"
           }
         ]
       }
@@ -484,37 +484,37 @@ window.KURAGE_NEWS = {
     "nutrition": [
       {
         "region": "日本",
-        "telop": "栄養バランスとロコモ",
-        "title": "栄養バランスのよい食事の人ほど、メタボやロコモになるリスクが低い傾向",
-        "summary": "味の素と弘前大学の解析です。【根拠の強さ：中（観察研究）】",
+        "telop": "和食で心臓を守る",
+        "title": "和食をよく取り入れる人ほど、心血管の病気で亡くなるリスクが約14%低い",
+        "summary": "三重大学などが約4万8000人を19年追跡しました。【根拠の強さ：中（長期の観察研究）】",
         "sources": [
           {
             "name": "Yahoo!ニュース",
-            "url": "https://news.yahoo.co.jp/articles/70c5da2b578db473208715e92974bdecff4827d5"
-          }
-        ]
-      },
-      {
-        "region": "日本",
-        "telop": "発酵性食物繊維と肌",
-        "title": "発酵性食物繊維を1日8gほど増やした人で、便通や肌の透明感に良い変化",
-        "summary": "摂南大学の4週間の試験の紹介です（以前の研究）。【根拠の強さ：中（小規模な比較試験）】",
-        "sources": [
-          {
-            "name": "Yahoo!ニュース",
-            "url": "https://news.yahoo.co.jp/articles/00eb14de4a648d772800ab658847e67f0a9beb0d"
+            "url": "https://news.yahoo.co.jp/articles/c8db42afa3a9da8cbcb2635c99f70d237f6ebc9c"
           }
         ]
       },
       {
         "region": "世界",
-        "telop": "ツバメの巣とラット",
-        "title": "食用ツバメの巣を与えたラットで、高脂肪食による体重増加と血圧上昇がおさえられた",
-        "summary": "国際会議での発表で、動物実験の段階です。【根拠の強さ：弱（動物実験・企業発表）】",
+        "telop": "長寿の人の腸内細菌",
+        "title": "100歳以上の人の腸内細菌の働きが、老いたマウスの代謝を改善した",
+        "summary": "胆汁酸からタウリンを切りはなす働きに注目した研究です。【根拠の強さ：弱（動物実験）】",
         "sources": [
           {
-            "name": "PR TIMES",
-            "url": "https://prtimes.jp/main/html/rd/p/000000009.000192378.html"
+            "name": "ナゾロジー",
+            "url": "https://nazology.kusuguru.co.jp/archives/216893"
+          }
+        ]
+      },
+      {
+        "region": "世界",
+        "telop": "DASH食と脳",
+        "title": "野菜・果物・豆・魚を多くとる「DASH食」に近い人ほど、認知機能が保たれる傾向",
+        "summary": "約15万9000人の研究です（以前の発表）。【根拠の強さ：中（観察研究）】",
+        "sources": [
+          {
+            "name": "ナゾロジー",
+            "url": "https://nazology.kusuguru.co.jp/archives/197018"
           }
         ]
       }
@@ -522,37 +522,37 @@ window.KURAGE_NEWS = {
     "spiritual": [
       {
         "region": "日本",
-        "telop": "今日は先負",
-        "title": "12月13日は六曜の「先負」",
-        "summary": "「先んずれば負ける」とされ、午前は控えめに、午後は吉といわれます。急がず落ち着いて過ごす日に。",
+        "telop": "今日は仏滅",
+        "title": "12月14日は六曜の「仏滅」",
+        "summary": "何事にも凶とされますが、「物事が終わって新しく始まる日」と前向きにとらえる考え方もあります。",
         "sources": [
           {
             "name": "ベストカレンダー",
-            "url": "https://bestcalendar.jp/koyomi/kotohajime"
+            "url": "https://bestcalendar.jp/2026/12/14/horoscope"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "正月事始め",
-        "title": "12月13日は「正月事始め」。お正月の準備を始める日",
-        "summary": "昔はこの日にすす払いをして、年神さまをむかえる支度を始めたといわれます。",
+        "telop": "今日は月徳日",
+        "title": "暦の上では「月徳日」という吉日",
+        "summary": "物事が順調に進みやすい日とされます。仏滅と重なっても、気持ちを前向きにするきっかけに。言い伝えとして楽しみましょう。",
         "sources": [
           {
             "name": "ベストカレンダー",
-            "url": "https://bestcalendar.jp/koyomi/kotohajime"
+            "url": "https://bestcalendar.jp/2026/12/14/horoscope"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "松迎えの日",
-        "title": "正月事始めには、門松にする松を山へとりに行く「松迎え」の風習も",
-        "summary": "新しい年の福をむかえる準備として、気持ちを切りかえる日にしてみては。",
+        "telop": "流れ星に願いを",
+        "title": "今夜はふたご座流星群のピーク。流れ星に願いごとをする風習も",
+        "summary": "願いが届くかはわかりませんが、夜空を見上げて自分の願いを考える時間は心を落ち着けてくれます。",
         "sources": [
           {
-            "name": "ベストカレンダー",
-            "url": "https://bestcalendar.jp/articles/5067"
+            "name": "国立天文台",
+            "url": "https://www.nao.ac.jp/astro/sky/2026/12-topics02.html"
           }
         ]
       }
@@ -560,37 +560,38 @@ window.KURAGE_NEWS = {
     "legend": [
       {
         "region": "日本",
-        "telop": "今年の漢字は14日",
-        "title": "「今年の漢字は毎年12月12日の発表」は、ちがう",
-        "summary": "2026年は12月14日の午後2時から、京都・清水寺で発表されます。",
-        "sources": [
-          {
-            "name": "日本漢字能力検定協会",
-            "url": "https://www.kanken.or.jp/kotoshinokanji/"
-          }
-        ]
-      },
-      {
-        "region": "日本",
-        "telop": "連れ去り未遂は？",
-        "title": "「静岡で外国人に子どもが連れ去られそうに」という投稿、警察は事件性なしと判断",
-        "summary": "SNSの話をそのまま広める前に、確かな情報か確かめることが大切です。",
-        "sources": [
-          {
-            "name": "日本ファクトチェックセンター",
-            "url": "https://www.factcheckcenter.jp/fact-check/affairs/misinformation-child-abduction-by-a-foreigner/"
-          }
-        ]
-      },
-      {
-        "region": "日本",
-        "telop": "すす払いは13日だけ？",
-        "title": "「すす払いは昔から12月13日」は、地域でちがった",
-        "summary": "江戸では12月8日、上方（京都・大阪）では13日にすす払いをしたといわれます。",
+        "telop": "討ち入りは12月14日？",
+        "title": "「赤穂浪士の討ち入りは12月14日」は、旧暦での話",
+        "summary": "討ち入りは元禄15年12月14日（旧暦）。今のカレンダーでは1703年の1月にあたります。",
+        "world": "忠臣蔵の物語は、歌舞伎や映画、ドラマで何度も描かれてきました。",
         "sources": [
           {
             "name": "ベストカレンダー",
-            "url": "https://bestcalendar.jp/koyomi/kotohajime"
+            "url": "https://bestcalendar.jp/articles/5078"
+          }
+        ]
+      },
+      {
+        "region": "日本",
+        "telop": "流れ星は星が落ちる？",
+        "title": "「流れ星は星が落ちてくるもの」は、まちがい",
+        "summary": "正体は宇宙のちりが地球の大気に飛びこんで光る現象です。ふたご座流星群のちりは、小惑星ファエトンが出したものとされます。",
+        "sources": [
+          {
+            "name": "国立天文台",
+            "url": "https://www.nao.ac.jp/astro/sky/2026/12-topics02.html"
+          }
+        ]
+      },
+      {
+        "region": "日本",
+        "telop": "仏滅と仏教",
+        "title": "「仏滅はお釈迦さまが亡くなった日」は、まちがい",
+        "summary": "六曜は中国から伝わった暦の考え方で、仏教とは関係がないとされます。「物滅」の字が変わったという説もあります。",
+        "sources": [
+          {
+            "name": "ベストカレンダー",
+            "url": "https://bestcalendar.jp/guides/kichijitsu/rokuyo"
           }
         ]
       }
@@ -598,13 +599,13 @@ window.KURAGE_NEWS = {
     "season": [
       {
         "region": "日本",
-        "telop": "正月事始め",
-        "title": "12月13日は正月事始め。年神さまをむかえる準備のスタート",
-        "summary": "すす払いや松迎えをして、新しい年の支度を始める日とされてきました。",
+        "telop": "カピバラのゆず湯",
+        "title": "伊豆シャボテン動物公園の「カピバラのゆず湯」が今シーズンで30回目",
+        "summary": "冬至の22日から来年1月11日まで。ぽかぽかのカピバラが見られます。",
         "sources": [
           {
-            "name": "ベストカレンダー",
-            "url": "https://bestcalendar.jp/articles/5067"
+            "name": "PR TIMES",
+            "url": "https://prtimes.jp/main/html/rd/p/000000308.000038159.html"
           }
         ]
       }
