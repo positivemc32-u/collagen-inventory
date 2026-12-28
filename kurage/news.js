@@ -7,46 +7,42 @@
 // 「四季と暦」は、節気と旬をアプリが自動で足すので、ここには季節のニュースを1件だけ入れます。
 // =============================================================
 window.KURAGE_NEWS = {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "sections": {
     "today": [
       {
         "region": "日本",
-        "telop": "日本海側で大雪",
-        "title": "東海・北陸では27日夜遅くにかけて日本海側で大雪、交通への影響に警戒",
-        "summary": "この冬一番の強い寒気の影響で、北海道ではJRの運休も続きました。",
+        "telop": "文科相が辞任",
+        "title": "関文部科学大臣が辞任、改造内閣で2人目",
+        "summary": "後任には高階恵美子氏が決まりました。",
         "sources": [
           {
             "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261227de98379"
-          },
-          {
-            "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261227de98372"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261228de98720"
           }
         ]
       },
       {
         "region": "世界",
-        "telop": "ヒズボラ幹部を殺害",
-        "title": "イスラエル軍、レバノンでヒズボラの軍事部門トップを殺害したと発表",
-        "summary": "報復の動きが心配されています。",
+        "telop": "キューバが断交表明",
+        "title": "キューバ外相「アメリカと外交関係を断絶」と海外メディアが報道",
+        "summary": "アメリカによる攻撃を受けての表明と伝えられています。外務省は、渡航の延期も含めた再検討を呼びかけています。",
         "sources": [
           {
             "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261227de98617"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261228de99129"
           }
         ]
       },
       {
-        "region": "世界",
-        "telop": "ロシアの攻撃準備？",
-        "title": "ゼレンスキー大統領「ロシアが大規模攻撃を準備」",
-        "summary": "年末年始の一時停戦の期間が終わったあと、首都キーウなどが攻撃を受けたと伝えられています。",
+        "region": "日本",
+        "telop": "配達先を勝手に変更",
+        "title": "ネット注文の配達先を勝手に変えられ、高額な商品が盗まれる被害",
+        "summary": "同じような被害が複数確認されています。",
         "sources": [
           {
             "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261227de98359"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261228de98879"
           }
         ]
       }
@@ -54,41 +50,41 @@ window.KURAGE_NEWS = {
     "ishikawa": [
       {
         "region": "日本",
-        "telop": "今季一番の雪",
-        "title": "続く寒波で今季一番の雪、金沢で10センチ、白山で21センチ",
-        "summary": "国道8号では車がノロノロと連なり、事故も相次ぎました。",
+        "telop": "一里野スキー場開業",
+        "title": "白山一里野温泉スキー場が営業開始、県内のトップを切る",
+        "summary": "雪不足で19日の開業を延期していましたが、28日に今季の営業が始まりました。",
         "sources": [
           {
             "name": "北國新聞",
-            "url": "https://www.hokkoku.co.jp/articles/-/2334679"
+            "url": "https://www.hokkoku.co.jp/articles/-/2335197"
           },
           {
             "name": "北國新聞",
-            "url": "https://www.hokkoku.co.jp/articles/-/2334440"
+            "url": "https://www.hokkoku.co.jp/articles/-/2334743"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "京田選手らの野球教室",
-        "title": "DeNAの京田陽太選手ら12人が、小松で野球教室",
-        "summary": "こまつドームで、学童野球チームの児童およそ270人を指導しました。",
+        "telop": "北陸学院は4強逃す",
+        "title": "全国高校バスケ、北陸学院はベスト4ならず",
+        "summary": "2連覇中の福岡大大濠に54対78で敗れました。",
         "sources": [
           {
             "name": "北國新聞",
-            "url": "https://www.hokkoku.co.jp/articles/-/2334639"
+            "url": "https://www.hokkoku.co.jp/articles/-/2334764"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "紅白の鏡餅",
-        "title": "紅白の鏡餅、金沢だけじゃない？分布が広がる",
-        "summary": "富山にも広がり、東京や関西では「かわいい」と話題になっていると、20代の記者が調べました。",
+        "telop": "市長もフルートで",
+        "title": "オーケストラ・アンサンブル金沢が、金沢市の仕事納め式で職員をねぎらう",
+        "summary": "ことしは初めて、村山市長もフルートで演奏に加わりました。",
         "sources": [
           {
             "name": "北國新聞",
-            "url": "https://www.hokkoku.co.jp/articles/-/2334123"
+            "url": "https://www.hokkoku.co.jp/articles/-/2335365"
           }
         ]
       }
@@ -96,37 +92,37 @@ window.KURAGE_NEWS = {
     "kosodate": [
       {
         "region": "日本",
-        "telop": "園が保護者会",
-        "title": "新潟県湯沢町で3歳児が亡くなった事故、園が緊急の保護者会",
-        "summary": "園は「取り返しのつかない事故」と文書で謝罪しました。",
+        "telop": "横浜市が臨時調査",
+        "title": "新潟で3歳児が亡くなった事故、横浜市が施設を臨時で調査",
+        "summary": "引率の態勢が適切だったかを調べるとしています。",
         "sources": [
           {
-            "name": "朝日新聞（Yahoo!ニュース）",
-            "url": "https://news.yahoo.co.jp/articles/1c2863668ab4635cbaee0b898532127b8b338e34"
+            "name": "共同通信（Yahoo!ニュース）",
+            "url": "https://news.yahoo.co.jp/articles/aa3b202b2b20dbc3b7313d7d29e743f2721feb16"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "発達は「ゆっくり」",
-        "title": "たんぽぽ白鳥久美子さん、3歳の長男の発達が「ゆっくり」と公表したわけ",
-        "summary": "試行錯誤の育児の中で、分かってきた向き合い方を語っています。",
+        "telop": "園児が鏡餅づくり",
+        "title": "青森県弘前市の保育園で、園児が餅つきと鏡餅づくり",
+        "summary": "臼ときねで餅をつき、ついた餅で鏡餅をつくりました。",
         "sources": [
           {
-            "name": "Hint-Pot（Yahoo!ニュース）",
-            "url": "https://news.yahoo.co.jp/articles/fbcc0eeb25bc05237b2d8dd2ec090f2ee3858ecd"
+            "name": "NHKニュース",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261228de98946"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "サンタライダース",
-        "title": "宮崎県川南町の保育園に「サンタライダース」がやってきた",
-        "summary": "バイク好きの人たちが保育園など14か所を回り、園児らおよそ460人にお菓子をプレゼントしました。",
+        "telop": "園児にお餅の贈り物",
+        "title": "岩手県紫波町で、お正月を前に園児にお餅を贈呈",
+        "summary": "保育園の子どもたちなどに、お餅が贈られました。",
         "sources": [
           {
-            "name": "宮崎日日新聞（Yahoo!ニュース）",
-            "url": "https://news.yahoo.co.jp/articles/1aaff0b0027321298f407b2a840f5185f0970070"
+            "name": "NHKニュース",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261228de98842"
           }
         ]
       }
@@ -134,37 +130,37 @@ window.KURAGE_NEWS = {
     "kids": [
       {
         "region": "日本",
-        "telop": "ひつじの正月飾り",
-        "title": "広島県庄原市で、来年の干支ひつじの正月飾りづくり",
-        "summary": "国営備北丘陵公園で、親子連れなどが飾りづくりを体験しました。",
+        "telop": "遊んで防災を学ぶ",
+        "title": "岩手県久慈市で、冬休み中の子どもたちが遊びを通して防災を学ぶ",
+        "summary": "遊びながら、災害への備えを学ぶ催しが開かれました。",
         "sources": [
           {
             "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261227de98561"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261228de98905"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "三味線と餅つき",
-        "title": "高知で、三味線の音にあわせて「よいしょ」と年末恒例の餅つき",
-        "summary": "音楽にあわせて、お正月用のお餅をつきました。",
+        "telop": "ひつじの置物づくり",
+        "title": "秋田県大館市で、小学生が来年の干支「ひつじ」の置物づくり",
+        "summary": "市内の小学生7人が参加しました。",
         "sources": [
           {
             "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261227de98551"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261228de98940"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "那智の滝のしめ縄",
-        "title": "和歌山県の「那智の滝」で、新年を前にしめ縄の張り替え",
-        "summary": "滝にかかるしめ縄は、7月と12月の年2回取り替えています。",
+        "telop": "除夜の鐘の練習",
+        "title": "福井県坂井市で、子どもたちがお寺の鐘つきを体験",
+        "summary": "大みそかの除夜の鐘を前に、地元の子どもたちが鐘をつきました。",
         "sources": [
           {
             "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261227de98640"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261228de98849"
           }
         ]
       }
@@ -172,40 +168,40 @@ window.KURAGE_NEWS = {
     "sports": [
       {
         "region": "日本",
-        "telop": "三浦佳生が初優勝",
-        "title": "フィギュア全日本選手権、男子シングルは21歳の三浦佳生が初優勝",
-        "summary": "完成度の高いジャンプを見せました。",
-        "detail": "フィギュアは、ショートプログラムとフリーの2つの演技の合計点で順位が決まります。",
+        "telop": "東海大福岡が初優勝",
+        "title": "バスケットボール全国高校選手権、女子は東海大福岡が初優勝",
+        "summary": "決勝で桜花学園に52対51で競り勝ちました。",
+        "detail": "バスケットボールは、ゴールの遠くから決めると3点、近くからだと2点。1点差の決勝は最後まで目が離せません。",
         "sources": [
           {
             "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261227de98671"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261228de98941"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "藤波朱理が連覇",
-        "title": "レスリング全日本選手権、藤波朱理が再起戦で優勝、大会連覇",
-        "summary": "女子57キロ級で優勝しました。",
-        "detail": "レスリングは、相手の両肩をマットにつける「フォール」を決めると、その場で勝ちになります。",
+        "telop": "高校サッカー開幕",
+        "title": "全国高校サッカー選手権が開幕、決勝は1月11日",
+        "summary": "開幕戦は、三重高校がPK戦の末に東京の堀越高校に勝ちました。",
+        "detail": "PK戦は、引き分けのときに5人ずつ順番にペナルティーキックをけって勝ち負けを決める方法です。",
         "sources": [
           {
             "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261227de98596"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261228de99000"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "紀平・西山組が初優勝",
-        "title": "フィギュア全日本、アイスダンスで紀平梨花・西山真瑚組が初優勝",
-        "summary": "合計172.59をマークしました。",
-        "detail": "アイスダンスはジャンプのかわりに、2人のステップや息の合った動きで音楽を表現する種目です。",
+        "telop": "母校で野球教室",
+        "title": "楽天の甲斐拓也選手ら、同じ学校の卒業生が母校で野球教室",
+        "summary": "プロ野球の選手やOBが、母校の子どもたちに野球を教えました。",
+        "detail": "甲斐選手はキャッチャー。ピッチャーの球を受けるだけでなく、試合全体の作戦を考える「グラウンドの司令塔」です。",
         "sources": [
           {
             "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261227de98562"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261228de98947"
           }
         ]
       }
@@ -213,37 +209,37 @@ window.KURAGE_NEWS = {
     "music": [
       {
         "region": "日本",
-        "telop": "レディクレ歌合戦",
-        "title": "大阪のロックフェス「RADIO CRAZY」の「レディクレ歌合戦」、ボーカル陣が決定",
-        "summary": "綾小路翔さんや林萌々子さん、レキシさんらが歌います。",
+        "telop": "今年イチバン聴いた歌",
+        "title": "日本テレビの音楽特番「今年イチバン聴いた歌 2026」が放送",
+        "summary": "M!LKや大森元貴さん、timelesz、HANAらが出演し、28日に5時間半にわたって生放送されました。",
         "sources": [
           {
             "name": "音楽ナタリー",
-            "url": "https://natalie.mu/music/news/701959"
+            "url": "https://natalie.mu/music/news/704494"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "SPYAIRの集大成",
-        "title": "SPYAIR、アニメの曲がいっぱいの2026年集大成ライブ",
-        "summary": "「エピソード2」での再会を、ファンと誓い合いました。",
+        "telop": "紅白のオープニング",
+        "title": "紅白歌合戦のオープニング企画が発表、二宮和也さんとM!LKらが「世界に一つだけの花」",
+        "summary": "番組テーマ「こえていこう、歌とともに。」のもと、出演者が歌をつないでいきます。",
         "sources": [
           {
             "name": "音楽ナタリー",
-            "url": "https://natalie.mu/music/news/704512"
+            "url": "https://natalie.mu/music/news/704297"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "Yo-Seaのライブ音源",
-        "title": "Yo-Sea、はじめてのフリーライブの音源を配信",
-        "summary": "VaVaさんやSTUTSさんらも参加しています。",
+        "telop": "Galileo GalileiのMV",
+        "title": "Galileo Galilei、クリスマスイブと大みそかにMVを公開",
+        "summary": "年末に2本のミュージックビデオが届けられます。",
         "sources": [
           {
             "name": "音楽ナタリー",
-            "url": "https://natalie.mu/music/news/704702"
+            "url": "https://natalie.mu/music/news/704592"
           }
         ]
       }
@@ -251,37 +247,37 @@ window.KURAGE_NEWS = {
     "science": [
       {
         "region": "世界",
-        "telop": "コンドルとクジラ",
-        "title": "熱帯のコンドルの口から、マッコウクジラのDNAが見つかった",
-        "summary": "コスタリカの森にすむトキイロコンドルから、海のクジラのDNAが検出されました。",
+        "telop": "系外惑星から電波",
+        "title": "「もしもし？」太陽系の外の惑星から直接届く電波を、史上はじめてキャッチ",
+        "summary": "およそ64光年先の巨大な惑星「がか座ベータ星b」から届いた電波だとされています。",
         "sources": [
           {
             "name": "ナゾロジー",
-            "url": "https://nazology.kusuguru.co.jp/archives/220527"
+            "url": "https://nazology.kusuguru.co.jp/archives/222136"
+          }
+        ]
+      },
+      {
+        "region": "日本",
+        "telop": "リュウグウに真水？",
+        "title": "小惑星リュウグウの地下には、生命の材料づくりにうってつけの「ほぼ真水の海」があった",
+        "summary": "生命の材料づくりに向いた環境が、地下にあったと報じられています。",
+        "sources": [
+          {
+            "name": "ナゾロジー",
+            "url": "https://nazology.kusuguru.co.jp/archives/222138"
           }
         ]
       },
       {
         "region": "世界",
-        "telop": "皮膚で呼吸するネズミ",
-        "title": "毛のない「ハダカデバネズミ」は、カエルのように皮膚でも呼吸していた",
-        "summary": "肺だけでなく、皮膚でも呼吸していることが確かめられたと報じられています。",
+        "telop": "抵抗ゼロの現象",
+        "title": "電気の抵抗がゼロになる現象が、マイナス3度ほどで始まると確認",
+        "summary": "電気の抵抗がゼロになる「超伝導」とよばれる現象についての研究です。",
         "sources": [
           {
             "name": "ナゾロジー",
-            "url": "https://nazology.kusuguru.co.jp/archives/219014"
-          }
-        ]
-      },
-      {
-        "region": "世界",
-        "telop": "宇宙最初の星？",
-        "title": "宇宙で最初の世代の星が輝いていた？約134億年前の銀河に有力な証拠",
-        "summary": "ウェッブ宇宙望遠鏡の観測で、銀河「Hebe」に最初の世代の星があった有力な証拠が見つかったとされています。",
-        "sources": [
-          {
-            "name": "sorae",
-            "url": "https://sorae.info/astronomy/20261225-hebe.html"
+            "url": "https://nazology.kusuguru.co.jp/archives/222134"
           }
         ]
       }
@@ -289,40 +285,39 @@ window.KURAGE_NEWS = {
     "anatomy": [
       {
         "region": "日本",
-        "telop": "危険なせきを見分ける",
-        "title": "冬に急増するのどのトラブル、“危険なせき”は音で見分ける",
-        "summary": "せきが続く期間の長さにも注意が必要だと伝えられています。",
-        "detail": "せきは、気道に入った異物を外に出そうとする体の守りの反応です。",
+        "telop": "胃腸薬の選び方",
+        "title": "胃もたれのときの市販の胃腸薬、NGな選び方と飲み方",
+        "summary": "胃もたれには、胃酸だけでなく胃の動きが弱っていることが関係する場合もあると、医師が解説しています。",
+        "detail": "胃は、伸び縮みする「ぜん動運動」で、食べ物を胃液とまぜて、おかゆのようにしてから腸へ送ります。",
         "sources": [
           {
-            "name": "テレビ朝日系（ANN）（Yahoo!ニュース）",
-            "url": "https://news.yahoo.co.jp/articles/db7ba5b7a11107695992c43fcd1ba1a832291414"
+            "name": "オトナンサー（Yahoo!ニュース）",
+            "url": "https://news.yahoo.co.jp/articles/e15b846bc12e21b6146dabd2694a0f64d8b518c4"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "のどのバリア",
-        "title": "医師に聞く、のどのバリア機能の守り方",
-        "summary": "冬の感染症対策として、のどの保湿が大切だと紹介されています。",
-        "detail": "のどは、空気の通り道と食べ物の通り道が交わる場所です。",
+        "telop": "胃をいたわる食材",
+        "title": "年末年始の食べすぎによる胃の疲れ、改善のカギは低脂質",
+        "summary": "たらや白ごはんなど、胃をいたわる食材が紹介されています。",
         "sources": [
           {
-            "name": "HALMEK up（Yahoo!ニュース）",
-            "url": "https://news.yahoo.co.jp/articles/df854bd2263223d81352df33d577f0dbcf05cbe0"
+            "name": "8760 by postseven（Yahoo!ニュース）",
+            "url": "https://news.yahoo.co.jp/articles/516440af0a79e3ee6e6e1e105abcaf91b9e64463"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "脂肪はどこにある？",
-        "title": "脂肪とは？役割・つくり・しくみ",
-        "summary": "皮膚の下の皮下脂肪や、おなかの中の内臓脂肪のほかに、骨の中や筋肉のあいだにも脂肪の組織があります。",
-        "detail": "骨の中の「骨髄」には、脂肪の多い黄色い骨髄もあります。",
+        "telop": "正月太りと停滞腸",
+        "title": "体重が戻らないのは「停滞腸」が原因かも",
+        "summary": "大腸の動きをよくする食材を、名付け親の医師がすすめています。",
+        "detail": "大腸は長さおよそ1.5メートル。食べたもののかすから水分を吸いとり、便をつくる場所です。",
         "sources": [
           {
-            "name": "ナゾロジー図鑑",
-            "url": "https://nazology.kusuguru.co.jp/zukan/karada/shibo"
+            "name": "南日本新聞（Yahoo!ニュース）",
+            "url": "https://news.yahoo.co.jp/articles/003c15c6884bf4a7f08d8d2d206ca9fdca60395b"
           }
         ]
       }
@@ -330,75 +325,75 @@ window.KURAGE_NEWS = {
     "phyto": [
       {
         "region": "日本",
-        "telop": "柚子湯の香りの科学",
-        "title": "冬至の「柚子湯」にはどんな効能がある？柚子の香りの科学",
-        "summary": "香り成分のリモネンなどには、緊張をやわらげる働きが期待されています。ただし、柚子湯で風邪を防げると科学的に確かめられたわけではないとされます。",
+        "telop": "2つの植物エキス",
+        "title": "セイヨウネズとメマツヨイグサのエキスの組み合わせで、表皮の細胞の成長を促す可能性",
+        "summary": "第一三共ヘルスケアが12月17日に研究結果を発表しました。",
         "sources": [
           {
-            "name": "Yahoo!ニュース エキスパート",
-            "url": "https://news.yahoo.co.jp/expert/articles/ef4b10d802efb8d09fc3259eeb8c3bd395aba1c7"
+            "name": "PR TIMES",
+            "url": "https://prtimes.jp/main/html/rd/p/000000292.000005551.html"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "北海道で甘草",
-        "title": "北海道安平町で、漢方薬の原料になる甘草を収穫",
-        "summary": "漢方薬の原料として、需要が増えていると伝えられています。",
+        "telop": "七草粥と胃腸",
+        "title": "七草粥は、胃腸にやさしい古来の風習",
+        "summary": "1月7日の七草粥には、お正月のごちそうで疲れた胃腸をいたわる意味もあるといわれます。",
         "sources": [
           {
-            "name": "苫小牧民報（Yahoo!ニュース）",
-            "url": "https://news.yahoo.co.jp/articles/470d314b915c07e99e2f860a20bb9b6541c1c877"
+            "name": "男の隠れ家デジタル（Yahoo!ニュース）",
+            "url": "https://news.yahoo.co.jp/articles/05e6c4a4b68dcd560d5d2240d043e791f796ce40"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "山形のベニバナ",
-        "title": "漢方薬として需要のある台湾に、山形県産のベニバナを売り込み",
-        "summary": "現地のバイヤーからは、高い評価を受けたと報じられています。",
+        "telop": "漢方会社が香港で登壇",
+        "title": "阿部養庵堂薬品の代表が、香港の長寿テクノロジーのサミットに12月29日に登壇",
+        "summary": "漢方にかかわる会社の、海外での発信の場です。",
         "sources": [
           {
-            "name": "YBC山形放送（Yahoo!ニュース）",
-            "url": "https://news.yahoo.co.jp/articles/9e0fe45a3a8855b5241ab7227be333bb12adc2ee"
+            "name": "PR TIMES",
+            "url": "https://prtimes.jp/main/html/rd/p/000000128.000037884.html"
           }
         ]
       }
     ],
     "aroma": [
       {
-        "region": "世界",
-        "telop": "ディオール ボエム",
-        "title": "ディオールが新作フレグランス「ディオール ボエム」を発売",
-        "summary": "創業者の青春時代に着想した、パチョリの香りです。1月1日に発売されると報じられています。",
+        "region": "日本",
+        "telop": "木曽ヒノキの香り",
+        "title": "木曽ヒノキの香り成分を、部屋の中で長く保つ研究を学会で発表",
+        "summary": "オフィスなどで、およそ1か月にわたって香り成分が出続けることを確かめたとしています。",
         "sources": [
           {
-            "name": "WWDJAPAN.com（Yahoo!ニュース）",
-            "url": "https://news.yahoo.co.jp/articles/f50dde45703a0cc0f20af46a25506650f488678e"
+            "name": "PR TIMES",
+            "url": "https://prtimes.jp/main/html/rd/p/000000290.000023783.html"
           }
         ]
       },
       {
-        "region": "世界",
-        "telop": "バナナとバニラの香り",
-        "title": "トム フォード ビューティの新作「モダン トロピック」",
-        "summary": "バナナとバニラが織りなす香りとして紹介されています。",
+        "region": "日本",
+        "telop": "香りと心の研究",
+        "title": "スカルプDが、香りと心と体の関係を探る「SCENT RESEARCH PROJECT」を展開",
+        "summary": "アートのイベントで行われた取り組みです。",
         "sources": [
           {
-            "name": "WWDJAPAN.com（Yahoo!ニュース）",
-            "url": "https://news.yahoo.co.jp/articles/6ac6e2629597ead47b8ca9b44e0d2660613f0fdb"
+            "name": "PR TIMES",
+            "url": "https://prtimes.jp/main/html/rd/p/000000783.000013377.html"
           }
         ]
       },
       {
-        "region": "世界",
-        "telop": "フローラルムスク",
-        "title": "ナルシソ ロドリゲスから、みずみずしいフローラルムスクの新フレグランス",
-        "summary": "1月20日に数量限定で発売されます。",
+        "region": "日本",
+        "telop": "物語の世界を香りで",
+        "title": "小説「ジョーカー・ゲーム」の世界を表現した香水とルームフレグランスが登場",
+        "summary": "原作シリーズをイメージした香りです。",
         "sources": [
           {
-            "name": "FASHIONSNAP（Yahoo!ニュース）",
-            "url": "https://news.yahoo.co.jp/articles/bba2e911ed14afa486148a77f0ac1dc03080a64b"
+            "name": "PR TIMES",
+            "url": "https://prtimes.jp/main/html/rd/p/000000579.000045988.html"
           }
         ]
       }
@@ -406,10 +401,10 @@ window.KURAGE_NEWS = {
     "sinary": [
       {
         "region": "日本",
-        "telop": "5つの約束②",
-        "title": "シナリーの5つの約束②「原料の原料までさかのぼる」",
-        "summary": "公式サイトでは、製品の原料のそのまた原料までさかのぼって確かめ、安全が確認されたものを使うと説明しています。",
-        "detail": "話したくなる豆知識：確かめるときには、漢方の知恵にも照らし合わせると紹介されています。",
+        "telop": "5つの約束③",
+        "title": "シナリーの5つの約束③「自然の原料のよさを生かす」",
+        "summary": "公式サイトでは、添加・精製・加工はなるべく避けるべきだと考えている、と説明しています。",
+        "detail": "話したくなる豆知識：手を加えすぎないことで、植物がもともと持つ持ち味を生かす、という考え方です。",
         "sources": [
           {
             "name": "シナリー公式（About）",
@@ -419,27 +414,27 @@ window.KURAGE_NEWS = {
       },
       {
         "region": "日本",
-        "telop": "顔と体にミルク",
-        "title": "エコル「ミルキー アイドル」は、顔にも体にも使える乳液",
-        "summary": "公式サイトでは「素肌を包み込むやさしさ。うるおいと香りが全身を癒します」と紹介しています。",
-        "detail": "話したくなる豆知識：シナリーのサロンでは、マッサージのときにもミルキー アイドルが使われています。",
+        "telop": "ヴィオレッタのラバンジン",
+        "title": "パル ヴィオレッタに入っている「ラバンジン油」",
+        "summary": "公式サイトの成分表では、ラベンダーの香りがベースのパル ヴィオレッタに、ラベンダー油とラバンジン油が入っています。",
+        "detail": "話したくなる豆知識：ラバンジンは、真正ラベンダーとスパイクラベンダーをかけあわせた植物といわれ、すっきりした香りが特徴とされます。",
         "sources": [
           {
-            "name": "シナリー公式（エコル）",
-            "url": "https://www.sinary.com/Products/GoodsList?brand=ECOL"
+            "name": "シナリー公式（パル ヴィオレッタ）",
+            "url": "https://www.sinary.com/products/item.aspx?id=PA-6"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "呼吸器⑧ のどの潤い",
-        "title": "呼吸器のしくみ⑧：のどの「線毛」は、潤っているときによく働く",
-        "summary": "気道の表面の細かい毛「線毛」は、粘液といっしょに異物を外へ運び出します。空気が乾くと、その働きが弱まるとされています。",
-        "detail": "話したくなる豆知識：この働きは「粘液線毛クリアランス」とよばれ、体を守るバリアのひとつです。",
+        "telop": "肌⑪ お風呂上がり",
+        "title": "肌のしくみ⑪：お風呂上がりの肌は、すぐに水分が逃げはじめる",
+        "summary": "皮膚科医は、入浴後1分ほどで肌の水分が蒸発しはじめるので、3分以内にスキンケアを始めるのが理想と話しています。",
+        "detail": "話したくなる豆知識：肌の水分は、角層の「天然保湿因子」や皮脂膜などが守っています。",
         "sources": [
           {
-            "name": "レタスクラブ（Yahoo!ニュース）",
-            "url": "https://news.yahoo.co.jp/articles/0e97901b47a70200704ae0d529e4c889692ef084"
+            "name": "TBS NEWS DIG（Yahoo!ニュース）",
+            "url": "https://news.yahoo.co.jp/articles/8863bc1cf5168a2ffbdd9569b9a0201439c65262"
           }
         ]
       }
@@ -447,37 +442,37 @@ window.KURAGE_NEWS = {
     "realestate": [
       {
         "region": "日本",
-        "telop": "空き家の特別控除",
-        "title": "空き家を売るときの「3000万円控除」、4年延長へ",
-        "summary": "12月25日に閣議決定された税制改正の大綱に盛り込まれました。",
+        "telop": "都心ワンルーム家賃",
+        "title": "都心のワンルームの家賃、過去最高の11万4300円",
+        "summary": "「8万円から10万円はもはや常識」とされる家賃の上昇と、借りる人の守り方が紹介されています。",
+        "sources": [
+          {
+            "name": "SPA!（Yahoo!ニュース）",
+            "url": "https://news.yahoo.co.jp/articles/749049762de635bfa0892d906d4b7028490b499b"
+          }
+        ]
+      },
+      {
+        "region": "日本",
+        "telop": "駐車場値上げにNO",
+        "title": "マンションの駐車場、一方的な5500円の値上げに裁判所が「NO」",
+        "summary": "不動産の高騰で、こうしたトラブルが増えているのではと伝えられています。",
+        "sources": [
+          {
+            "name": "産経新聞（Yahoo!ニュース）",
+            "url": "https://news.yahoo.co.jp/articles/770a61dace92cb76ee355d479a00163c1415631c"
+          }
+        ]
+      },
+      {
+        "region": "日本",
+        "telop": "家賃が28年ぶり上昇率",
+        "title": "賃貸の家賃、およそ28年ぶりの上昇率に",
+        "summary": "平均の家賃で試算すると、2年で東京23区はおよそ5万2600円、全国でおよそ1万2400円、負担が増える計算です。",
         "sources": [
           {
             "name": "LIMO（Yahoo!ニュース）",
-            "url": "https://news.yahoo.co.jp/articles/9fb86f6d4db886db591aa6305efd8d62169d18c4"
-          }
-        ]
-      },
-      {
-        "region": "日本",
-        "telop": "空き家をサブリース",
-        "title": "福島県川内村、空き家を「サブリース」で活用するモデル事業へ",
-        "summary": "村が空き家を借りて修繕し、移住者に貸し出す方針です。",
-        "sources": [
-          {
-            "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261223de96307"
-          }
-        ]
-      },
-      {
-        "region": "日本",
-        "telop": "空き家900万戸の内訳",
-        "title": "「空き家が増えているのに不動産投資は大丈夫？」空き家900万戸の意外な内訳",
-        "summary": "空き家のおよそ半分は賃貸用で、放置された家とは限らないと、現役の大家さんが解説しています。",
-        "sources": [
-          {
-            "name": "THE GOLD ONLINE（Yahoo!ニュース）",
-            "url": "https://news.yahoo.co.jp/articles/8614fa1e4294d19857fcbd30ae156234317813dc"
+            "url": "https://news.yahoo.co.jp/articles/8d3463fd4704f8be693c5bf86f4478e64c4003dd"
           }
         ]
       }
@@ -485,37 +480,37 @@ window.KURAGE_NEWS = {
     "nutrition": [
       {
         "region": "世界",
-        "telop": "フラボノイドと食事",
-        "title": "食事からのフラボノイド摂取が多いと、がんによる死亡リスクが低い傾向",
-        "summary": "およそ1万人を8年近く観察したデータの報告です。【根拠の強さ：観察研究なので、因果関係まではわからない】",
-        "sources": [
-          {
-            "name": "Yahoo!ニュース エキスパート",
-            "url": "https://news.yahoo.co.jp/expert/articles/9d1f634c2fff22f559d4085fa5a78c2ace1fd9f4"
-          }
-        ]
-      },
-      {
-        "region": "世界",
-        "telop": "果物と大腸がん",
-        "title": "果物をとることが、大腸がんの予防に役立つ可能性",
-        "summary": "研究で示されたと報じられています。【根拠の強さ：可能性を示した段階】",
-        "sources": [
-          {
-            "name": "メディカルドック（Yahoo!ニュース）",
-            "url": "https://news.yahoo.co.jp/articles/4e7b5a35bac4e0abd23fc391ebe96cc638654e23"
-          }
-        ]
-      },
-      {
-        "region": "世界",
-        "telop": "食物繊維と心臓",
-        "title": "「食物繊維×遺伝子」の新発見、心血管リスクにも関係",
-        "summary": "腸内細菌が食物繊維からつくる物質を感じとるしくみが、心臓や血管の病気のリスクに関わるとされています。【根拠の強さ：約40万人の遺伝子データの研究】",
+        "telop": "果物を食べる大人1%",
+        "title": "果物を十分に食べている大人は、世界に1%もいなかった",
+        "summary": "目安の量まで果物を食べている大人は、世界で1%に満たないと推定されました。12月15日に医学誌で発表されています。【根拠の強さ：世界の推計データにもとづく研究】",
         "sources": [
           {
             "name": "ナゾロジー",
-            "url": "https://nazology.kusuguru.co.jp/archives/178773"
+            "url": "https://nazology.kusuguru.co.jp/archives/220529"
+          }
+        ]
+      },
+      {
+        "region": "世界",
+        "telop": "超加工食品とインスリン",
+        "title": "栄養が同じでも、超加工食品はインスリンを大きく上げる",
+        "summary": "栄養成分をそろえた食事でも、加工の多い食事のほうが、血糖値を下げるホルモンのインスリンがはっきり上がったと報告されています。【根拠の強さ：比べる試験】",
+        "sources": [
+          {
+            "name": "ナゾロジー",
+            "url": "https://nazology.kusuguru.co.jp/archives/200912"
+          }
+        ]
+      },
+      {
+        "region": "日本",
+        "telop": "食べすぎのダメージ",
+        "title": "おせちや新年会、食べすぎのダメージをへらす食べ物",
+        "summary": "医師が、年始の食べすぎに備える食べ物を解説しています。【根拠の強さ：専門家の解説】",
+        "sources": [
+          {
+            "name": "CHANTO WEB（Yahoo!ニュース）",
+            "url": "https://news.yahoo.co.jp/articles/84e1b88178729c5534c7a9b9cd31490bd44b5520"
           }
         ]
       }
@@ -523,37 +518,37 @@ window.KURAGE_NEWS = {
     "spiritual": [
       {
         "region": "日本",
-        "telop": "28日は一粒万倍日",
-        "title": "12月28日は、赤口と一粒万倍日が重なる日",
-        "summary": "赤口は正午ごろだけが吉とされる日です。暦の言い伝えとして楽しみましょう。",
+        "telop": "鏡餅を飾る日",
+        "title": "鏡餅はいつから飾る？実は避けたい日も",
+        "summary": "29日は「苦」に通じ、31日は「一夜飾り」として避けるという言い伝えがあります。28日か30日に飾るとよいとされます。",
         "sources": [
           {
-            "name": "ベストカレンダー（赤口）",
-            "url": "https://bestcalendar.jp/2026/shakko"
+            "name": "モダンリビング（Yahoo!ニュース）",
+            "url": "https://news.yahoo.co.jp/articles/d1680907bbc3bfed8c685cbf836121acbb84f1fb"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "亀石のしめ縄",
-        "title": "宮崎県日南市の鵜戸神宮で迎春の準備、「亀石」のしめ縄も交換",
-        "summary": "新しい年を迎えるため、しめ縄が新しいものに取り替えられました。",
+        "telop": "高山陣屋のすす払い",
+        "title": "岐阜県高山市の「高山陣屋」で、年末恒例のすす払い",
+        "summary": "一年のほこりを払い、新しい年を迎える準備です。",
         "sources": [
           {
             "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261227de98565"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261228de99065"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "大しめ縄を奉納",
-        "title": "三重県鈴鹿市の椿大神社で、氏子が大しめ縄を張り替え",
-        "summary": "氏子たちがつくった大きなしめ縄が奉納されました。",
+        "telop": "神社のしめ縄づくり",
+        "title": "長崎県諫早市で、小学生が神社のしめ縄づくりを体験",
+        "summary": "鳥居につけるしめ縄づくりに、地域の子どもたちも参加しました。",
         "sources": [
           {
             "name": "NHKニュース",
-            "url": "https://news.web.nhk/newsweb/na/nd-20261227de98566"
+            "url": "https://news.web.nhk/newsweb/na/nd-20261228de98777"
           }
         ]
       }
@@ -561,37 +556,37 @@ window.KURAGE_NEWS = {
     "legend": [
       {
         "region": "日本",
-        "telop": "丙午の迷信",
-        "title": "「丙午（ひのえうま）」の迷信、データから読み解くと",
-        "summary": "判定：根拠のない迷信。1966年には出生数が大きく減りましたが、迷信に科学的な根拠はないとされています。",
-        "sources": [
-          {
-            "name": "Science Portal（Yahoo!ニュース）",
-            "url": "https://news.yahoo.co.jp/articles/316a0edecefce557da80b8944c32e863a62b1944"
-          }
-        ]
-      },
-      {
-        "region": "日本",
-        "telop": "年越しそばの由来",
-        "title": "「年越しそば」は、月末に食べる習慣から？",
-        "summary": "判定：諸説あり。江戸の商家で毎月のみそかにそばを食べた習慣が、大みそかだけに残ったという説が紹介されています。",
+        "telop": "29日の餅は縁起悪い？",
+        "title": "鏡餅を飾るのに、縁起の悪い日があるってホント？",
+        "summary": "判定：言い伝え。29日は「苦」に通じるといわれますが、29を「ふく」と読んで、この日に餅をつく地域もあります。",
         "sources": [
           {
             "name": "Yahoo!ニュース エキスパート",
-            "url": "https://news.yahoo.co.jp/expert/articles/283e1157f728433ee83c8c002dde080b75d7cbb6"
+            "url": "https://news.yahoo.co.jp/expert/articles/5e8aeefa9e67dce1831110eadf858487b1a7c313"
           }
         ]
       },
       {
         "region": "日本",
-        "telop": "大掃除は法律の義務？",
-        "title": "大掃除は法律上の「義務」？かつては警察官が点検も",
-        "summary": "判定：記事によると、かつては警察官が点検した時代もあったそうです。いまは実施する人が年々減っていると報じられています。",
+        "telop": "三が日のタブー",
+        "title": "正月三が日に「やってはいけない」こと",
+        "summary": "判定：言い伝え。昔からのしきたりとして紹介されているもので、守らないと悪いことが起きるという根拠はありません。",
         "sources": [
           {
-            "name": "時事通信（Yahoo!ニュース）",
-            "url": "https://news.yahoo.co.jp/articles/1c542c347b56647bfdc98b7882a8e1392a2ad386"
+            "name": "HALMEK up（Yahoo!ニュース）",
+            "url": "https://news.yahoo.co.jp/articles/1d5e1d4a67b29938b2f0bf8d305f18db68c97196?page=2"
+          }
+        ]
+      },
+      {
+        "region": "日本",
+        "telop": "京成線の置き石説",
+        "title": "京成押上線の脱線事故は「置き石」が原因？",
+        "summary": "判定：確認できない。日本ファクトチェックセンターは、そうした原因を示す情報は確認できないとしています。",
+        "sources": [
+          {
+            "name": "日本ファクトチェックセンター",
+            "url": "https://www.factcheckcenter.jp/"
           }
         ]
       }
@@ -599,13 +594,13 @@ window.KURAGE_NEWS = {
     "season": [
       {
         "region": "日本",
-        "telop": "寒ブリの水揚げ",
-        "title": "寒ブリ、小ぶりでも水揚げは好調",
-        "summary": "石川県内では7キロ前後の中小型が目立ち、漁業者は大物に期待しています。",
+        "telop": "干支の羊とふれあう",
+        "title": "沖縄の動物園で、来年の干支の羊とふれあう催し",
+        "summary": "家族連れでにぎわいました。",
         "sources": [
           {
-            "name": "北國新聞",
-            "url": "https://www.hokkoku.co.jp/articles/-/2334324"
+            "name": "NHKニュース",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261228de98774"
           }
         ]
       }
